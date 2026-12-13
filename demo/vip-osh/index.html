@@ -1,63 +1,344 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VIP Barbershop — барбершоп в Оше</title>
-<meta name="description" content="Мужские и детские стрижки в «VIP Barbershop». Приходите, когда удобно, или запишитесь заранее в WhatsApp.">
+<meta name="description" content="Мужские и детские стрижки в Оше. Ежедневно с 10:00 до 22:00, улица Курманжан Датка, 115/3. Запись в WhatsApp.">
 <meta name="robots" content="noindex">
-<meta property="og:title" content="VIP Barbershop — барбершоп в Оше"><meta property="og:description" content="Мужские и детские стрижки в «VIP Barbershop». Приходите, когда удобно, или запишитесь заранее в WhatsApp.">
-<meta name="theme-color" content="#F2EDE3">
-<link rel="stylesheet" href="../_assets/site.css">
-<style>:root{--bg:#F2EDE3;--bg2:#E8E1D3;--ink:#16201B;--mute:#5E655F;--acc:#1F5A43;--acc2:#E3B26B;--on-acc:#fff;--on-acc2:#16201B;--card:#ffffff;--soft:color-mix(in srgb,#1F5A43 14%,transparent);--line:color-mix(in srgb,#16201B 14%,transparent);--deep:#16201B;--on-deep:#F2EDE3;--disp:Oswald,Georgia,serif;--dw:700;--ls:.01em;--emst:normal;--text:Manrope;color-scheme:light}</style>
-</head><body class="up">
-<script>if(/[?&]video=1/.test(location.search))document.documentElement.classList.add('video')</script>
-<div class="demo">Демо-версия сайта для «Vip». Подготовил Мухаммедюсуф Орунбеков · <a href="https://yusuf4ikkk.github.io/">портфолио</a></div>
-<header class="nav"><div class="wrap">
- <a class="logo" href="#top"><span class="mk">VB</span><span>VIP Barbershop</span></a>
- <nav class="links"><a href="#services">Услуги</a><a href="#why">Почему мы</a><a href="#contacts">Контакты</a></nav>
- <a class="btn sm" href="https://wa.me/996508196197?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%C2%ABVIP%20Barbershop%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F.">Записаться</a>
+<meta name="theme-color" content="#0E0E0F">
+<meta property="og:title" content="VIP Barbershop — барбершоп в Оше">
+<meta property="og:description" content="Мужские и детские стрижки. Ежедневно 10:00–22:00. Запись в WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1200&h=630&q=80">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="../_fonts/fonts.css">
+<style>
+:root{--bg:#0E0E0F;--bg2:#161617;--bg3:#1E1E20;--ink:#F2ECE2;--mute:#A7A196;--gold:#C9A25E;--gold2:#E4C98F;--line:rgba(242,236,226,.12);--wa:#25D366;--head:Oswald,"Arial Narrow",sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--head);font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:1;margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:4px;background:var(--gold);color:#0E0E0F;font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:background .3s,transform .3s}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.line{background:transparent;color:var(--ink);border:1.5px solid rgba(242,236,226,.4)}
+.btn.line:hover{border-color:var(--gold);color:var(--gold2)}
+.btn svg{width:20px;height:20px;flex:none}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+.ph{background:var(--bg3) center/cover no-repeat}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- demo note -->
+<style>.demo{background:var(--gold);color:#0E0E0F;font-size:12.5px;font-weight:600;text-align:center;padding:7px 14px;line-height:1.35}.demo a{color:inherit}</style>
+<div class="demo">Демо-версия сайта для VIP Barbershop · подготовил Мухаммедюсуф Орунбеков · <a href="https://yusuf4ikkk.github.io/">портфолио</a></div>
+
+<!-- header -->
+<style>
+.hdr{position:sticky;top:0;z-index:50;background:rgba(14,14,15,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand b{width:44px;height:44px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;font:700 15px var(--head);color:var(--gold)}
+.brand span{font:700 20px/1 var(--head);text-transform:uppercase;letter-spacing:.04em}
+.brand small{display:block;font:500 11px Manrope;letter-spacing:.2em;color:var(--mute);margin-top:4px}
+.menu{display:none;gap:28px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.menu a{text-decoration:none;color:var(--mute);transition:color .3s}.menu a:hover{color:var(--ink)}
+.hdr .tel{display:none;font-weight:700;text-decoration:none}
+.hdr .btn{min-height:42px;padding:0 16px;font-size:13px}
+@media(min-width:980px){.menu{display:flex}.hdr .tel{display:block}}
+</style>
+<header class="hdr"><div class="wrap">
+ <a class="brand" href="#top"><b>VB</b><span>VIP Barbershop<small>ОШ · С 10 ДО 22</small></span></a>
+ <nav class="menu"><a href="#services">Услуги</a><a href="#styles">Стрижки</a><a href="#about">О нас</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav>
+ <a class="tel" href="tel:+996508196197">+996 508 196 197</a>
+ <a class="btn" data-wa="Здравствуйте! Хочу записаться на стрижку." href="#">Записаться</a>
 </div></header>
-<section class="hero" id="top"><div class="wrap">
- <div class="t">
-  <span class="kick">Барбершоп · Ош</span>
-  <h1>Мужская стрижка <em>без компромиссов</em></h1>
-  <p class="lead">Мужские и детские стрижки в «VIP Barbershop». Приходите, когда удобно, или запишитесь заранее в WhatsApp.</p>
-  <div class="ctas"><a class="btn" href="https://wa.me/996508196197?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%C2%ABVIP%20Barbershop%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43a9.38 9.38 0 0 1 9.42 9.44c0 5.2-4.23 9.43-9.43 9.43zm8.02-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.03-1.58a11.3 11.3 0 0 0 5.4 1.38h.01c6.25 0 11.33-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.02z"/></svg>Записаться в WhatsApp</a><a class="btn ghost" href="#services">Смотреть услуги</a></div>
-  <div class="chips"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Ош, Улица Курманжан датка, 115/3, 1 этаж</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Ежедневно 10:00–22:00</span></div>
- </div>
- <div class="art"><svg viewBox="0 0 500 500" aria-hidden="true"><defs><path id="rp" d="M250,250 m-212,0 a212,212 0 1,1 424,0 a212,212 0 1,1 -424,0"/></defs>
-<g class="spin"><text style="fill:var(--ink);opacity:.55;font:600 15px var(--text);letter-spacing:3px"><textPath href="#rp" textLength="1325" lengthAdjust="spacing">VIP BARBERSHOP · ОШ · ЗАПИСЬ ОТКРЫТА · VIP BARBERSHOP · ОШ · ЗАПИСЬ ОТКРЫТА · VIP BARBERSHOP · ОШ · ЗАПИСЬ ОТКРЫТА · VIP BARBERSHOP · ОШ · ЗАПИСЬ ОТКР</textPath></text></g><circle cx="250" cy="250" r="160" style="fill:var(--acc)"/><circle cx="250" cy="250" r="142" fill="none" style="stroke:var(--bg)" stroke-width="2" stroke-dasharray="4 7"/>
-<text x="250" y="290" text-anchor="middle" style="fill:var(--bg);font:700 150px var(--disp)">VB</text><text x="250" y="340" text-anchor="middle" style="fill:var(--bg);font:700 18px var(--disp);letter-spacing:6px">EST · ОШ</text>
-<g transform="translate(396 120)"><rect x="0" y="0" width="34" height="250" rx="17" style="fill:var(--card);stroke:var(--line)"/><clipPath id="pc"><rect x="3" y="3" width="28" height="244" rx="14"/></clipPath><g clip-path="url(#pc)"><rect x="-40" y="-56" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--ink)"/><rect x="-40" y="-28" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--acc)"/><rect x="-40" y="0" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--ink)"/><rect x="-40" y="28" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--acc)"/><rect x="-40" y="56" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--ink)"/><rect x="-40" y="84" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--acc)"/><rect x="-40" y="112" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--ink)"/><rect x="-40" y="140" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--acc)"/><rect x="-40" y="168" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--ink)"/><rect x="-40" y="196" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--acc)"/><rect x="-40" y="224" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--ink)"/><rect x="-40" y="252" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--acc)"/><rect x="-40" y="280" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--ink)"/><rect x="-40" y="308" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--acc)"/><rect x="-40" y="336" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--ink)"/><rect x="-40" y="364" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--acc)"/><rect x="-40" y="392" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--ink)"/><rect x="-40" y="420" width="120" height="14" transform="rotate(-35 0 0)" style="fill:var(--acc)"/></g></g>
-<g class="float"><path class="" style="fill:var(--acc)" transform="translate(110 140) scale(0.9)" d="M0-20 4-4 20 0 4 4 0 20-4 4-20 0-4-4z"/></g></svg></div>
-</div></section>
-<div class="tick" aria-hidden="true"><div class="r"><span>Мужские стрижки</span><i>✦</i> <span>Детские стрижки</span><i>✦</i> <span>Мужские стрижки</span><i>✦</i> <span>Детские стрижки</span><i>✦</i><span>Мужские стрижки</span><i>✦</i> <span>Детские стрижки</span><i>✦</i> <span>Мужские стрижки</span><i>✦</i> <span>Детские стрижки</span><i>✦</i></div></div>
+
+<!-- hero -->
+<style>
+.hero{position:relative;min-height:calc(100svh - 100px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero .bgimg{position:absolute;inset:0;z-index:-2;background-image:url(https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1800&q=80);background-position:60% 30%;transform:scale(1.08);animation:zoom 18s var(--ease) forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,14,15,.35) 0%,rgba(14,14,15,.55) 45%,#0E0E0F 100%),linear-gradient(90deg,rgba(14,14,15,.85) 0%,rgba(14,14,15,0) 70%)}
+.hero .wrap{width:100%;padding-top:90px;padding-bottom:46px}
+.hero h1{font-size:clamp(52px,14vw,132px);line-height:.92;max-width:900px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:clamp(17px,4.5vw,21px);color:#DCD5C8;max-width:520px;margin:22px 0 30px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:44px;border-top:1px solid var(--line)}
+.facts div{padding:18px 14px 0 0}
+.facts b{display:block;font:700 clamp(20px,5vw,30px)/1 var(--head);color:var(--gold)}
+.facts span{font-size:13px;color:var(--mute);line-height:1.35;display:block;margin-top:6px}
+.hero .t>*{animation:up 1s var(--ease) both}.hero .t>*:nth-child(2){animation-delay:.1s}.hero .t>*:nth-child(3){animation-delay:.2s}.hero .t>*:nth-child(4){animation-delay:.3s}.hero .t>*:nth-child(5){animation-delay:.4s}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
+</style>
+<section class="hero" id="top">
+ <div class="bgimg ph" role="img" aria-label="Барбер работает опасной бритвой"></div>
+ <div class="wrap"><div class="t">
+  <div class="eyebrow">Барбершоп в Оше</div>
+  <h1>Стрижка, после которой <em>смотрят вслед</em></h1>
+  <p>Мужские и детские стрижки в VIP Barbershop. Чёткий контур, аккуратные переходы и спокойная атмосфера каждый день с 10:00 до 22:00.</p>
+  <div class="ctas">
+   <a class="btn" data-wa="Здравствуйте! Хочу записаться на стрижку." href="#"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg>Записаться в WhatsApp</a>
+   <a class="btn line" href="#services">Услуги</a>
+  </div>
+  <div class="facts">
+   <div><b>10–22</b><span>каждый день без выходных</span></div>
+   <div><b>2</b><span>филиала в Оше</span></div>
+   <div><b>WhatsApp</b><span>запись в пару сообщений</span></div>
+  </div>
+ </div></div>
+</section>
+
+<!-- marquee -->
+<style>
+.mq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:18px 0;background:var(--bg)}
+.mq div{display:inline-flex;gap:34px;padding-right:34px;animation:mq 30s linear infinite;font:700 clamp(22px,5vw,34px)/1 var(--head);text-transform:uppercase;letter-spacing:.02em}
+.mq i{font-style:normal;color:var(--gold)}
+.mq .o{color:transparent;-webkit-text-stroke:1px rgba(242,236,226,.55)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div>
+ <span>Мужские стрижки</span><i>✦</i><span class="o">Фейд</span><i>✦</i><span>Детские стрижки</span><i>✦</i><span class="o">Классика</span><i>✦</i><span>Укладка</span><i>✦</i><span class="o">Кроп</span><i>✦</i>
+ <span>Мужские стрижки</span><i>✦</i><span class="o">Фейд</span><i>✦</i><span>Детские стрижки</span><i>✦</i><span class="o">Классика</span><i>✦</i><span>Укладка</span><i>✦</i><span class="o">Кроп</span><i>✦</i>
+</div></div>
+
+<!-- services -->
+<style>
+.sec{padding:clamp(70px,10vw,120px) 0}
+.sh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:40px}
+.sh h2{font-size:clamp(40px,9vw,76px)}
+.sh p{max-width:420px;color:var(--mute);margin:0}
+.svc{display:grid;gap:18px}
+.sv{position:relative;display:grid;background:var(--bg2);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.sv .ph{aspect-ratio:4/3;transition:transform 1s var(--ease)}
+.sv:hover .ph{transform:scale(1.04)}
+.sv .in{padding:26px 22px 26px;display:flex;flex-direction:column;gap:14px}
+.sv .n{font:700 14px var(--head);color:var(--gold);letter-spacing:.14em}
+.sv h3{font-size:clamp(30px,6vw,42px)}
+.sv p{margin:0;color:#CFC8BB}
+.sv ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sv li{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:var(--mute)}
+.sv li::before{content:"";flex:none;width:7px;height:7px;margin-top:9px;background:var(--gold);transform:rotate(45deg)}
+.sv .btn{align-self:flex-start;margin-top:6px}
+@media(min-width:900px){.svc{grid-template-columns:1fr 1fr}.sv{grid-template-rows:auto 1fr}}
+</style>
 <section class="sec" id="services"><div class="wrap">
- <div class="head rv"><span class="kick">Услуги</span><h2>Всё, что нужно, <em>в одном месте</em></h2><p>Скажите, какой результат хотите, — барбер подберёт форму под вас.</p></div>
- <div class="grid"><article class="card rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg></span><h3>Мужские стрижки</h3><p>Аккуратная форма и чистый контур.</p><span class="n">01</span></article><article class="card rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"/></svg></span><h3>Детские стрижки</h3><p>Спокойно и терпеливо, чтобы ребёнку было комфортно.</p><span class="n">02</span></article></div>
+ <div class="sh rv"><div><div class="eyebrow">Услуги</div><h2>Что мы делаем</h2></div><p>Расскажите барберу, что хотите, или покажите фото. Подберём форму под ваш тип волос и лица.</p></div>
+ <div class="svc">
+  <article class="sv rv">
+   <div class="ph" style="background-image:url(https://images.unsplash.com/photo-1647140655214-e4a2d914971f?auto=format&fit=crop&w=1100&q=75)" role="img" aria-label="Барбер стрижёт клиента ножницами"></div>
+   <div class="in"><span class="n">01</span><h3>Мужская стрижка</h3>
+    <p>Классика, фейд, кроп или что-то своё. Барбер сначала уточнит, как вы обычно укладываетесь, и сделает форму, которая держится без лишних усилий.</p>
+    <ul><li>Консультация: обсуждаем длину и форму</li><li>Стрижка машинкой и ножницами</li><li>Чистый контур и укладка в конце</li></ul>
+    <a class="btn" data-wa="Здравствуйте! Хочу записаться на мужскую стрижку." href="#">Записаться</a></div>
+  </article>
+  <article class="sv rv">
+   <div class="ph" style="background-image:url(https://images.unsplash.com/photo-1704072650662-76df3af134a7?auto=format&fit=crop&w=1100&q=75)" role="img" aria-label="Мальчик стрижётся в барбершопе"></div>
+   <div class="in"><span class="n">02</span><h3>Детская стрижка</h3>
+    <p>Стрижём мальчиков спокойно и без спешки. Ребёнок сидит в кресле, как взрослый, а родители получают аккуратную стрижку, которую легко поддерживать.</p>
+    <ul><li>Терпеливо, без суеты</li><li>Модная или простая стрижка на каждый день</li><li>Можно записаться вместе с папой</li></ul>
+    <a class="btn" data-wa="Здравствуйте! Хочу записать ребёнка на стрижку." href="#">Записать ребёнка</a></div>
+  </article>
+ </div>
 </div></section>
-<section class="sec alt" id="why"><div class="wrap">
- <div class="head rv"><span class="kick">Почему к нам</span><h2>Вам у нас <em>понравится</em></h2></div>
- <div class="why"><div class="wi rv"><span class="dot">1</span><b>Каждый день</b><span>Ежедневно 10:00–22:00. Удобно прийти до работы или вечером.</span></div><div class="wi rv"><span class="dot">2</span><b>Чёткая работа</b><span>Аккуратные переходы и ровный контур.</span></div><div class="wi rv"><span class="dot">3</span><b>Без ожидания</b><span>Запишитесь заранее и приходите к своему времени.</span></div><div class="wi rv"><span class="dot">4</span><b>Свои люди</b><span>Спокойная атмосфера, где можно просто расслабиться.</span></div></div>
+
+<!-- styles carousel -->
+<style>
+.sty{background:var(--bg2);border-block:1px solid var(--line)}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-right:-20px;padding-right:20px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.st{flex:0 0 min(78%,320px);scroll-snap-align:start;position:relative;border-radius:6px;overflow:hidden;aspect-ratio:3/4}
+.st .ph{position:absolute;inset:0}
+.st::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(14,14,15,.92))}
+.st div{position:absolute;left:18px;right:18px;bottom:18px;z-index:1}
+.st h3{font-size:30px}
+.st p{margin:6px 0 0;font-size:14px;color:#D2CABD;line-height:1.45}
+.arw{display:flex;gap:8px}
+.arw button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.arw button:hover{border-color:var(--gold);color:var(--gold)}
+</style>
+<section class="sec sty" id="styles"><div class="wrap">
+ <div class="sh rv"><div><div class="eyebrow">Стрижки</div><h2>Выберите свой стиль</h2></div><div class="arw"><button type="button" id="prev" aria-label="Назад">←</button><button type="button" id="next" aria-label="Вперёд">→</button></div></div>
+ <div class="rail" id="rail">
+  <div class="st"><div class="ph" style="background-image:url(https://images.unsplash.com/photo-1705976062088-5433328c2dcd?auto=format&fit=crop&w=700&q=75)"></div><div><h3>Фейд</h3><p>Плавный переход от кожи к длине. Аккуратно и современно.</p></div></div>
+  <div class="st"><div class="ph" style="background-image:url(https://images.unsplash.com/photo-1648221122323-572c13a31663?auto=format&fit=crop&w=700&q=75)"></div><div><h3>Классика</h3><p>Ровная форма с пробором — подходит и для работы, и для праздника.</p></div></div>
+  <div class="st"><div class="ph" style="background-image:url(https://images.unsplash.com/photo-1657105052497-f996284ffff8?auto=format&fit=crop&w=700&q=75)"></div><div><h3>Кроп</h3><p>Короткая текстурная стрижка с чёлкой. Укладка за минуту.</p></div></div>
+  <div class="st"><div class="ph" style="background-image:url(https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=700&q=75)"></div><div><h3>Укладка</h3><p>Объём и форма, которые держатся весь день.</p></div></div>
+  <div class="st"><div class="ph" style="background-image:url(https://images.unsplash.com/photo-1640301133857-c4bc5789c1bb?auto=format&fit=crop&w=700&q=75)"></div><div><h3>Своя идея</h3><p>Покажите фото — барбер подскажет, как это будет смотреться на вас.</p></div></div>
+ </div>
 </div></section>
-<section class="sec"><div class="wrap">
- <div class="head rv"><span class="kick">Как записаться</span><h2>Три шага — <em>и готово</em></h2></div>
- <div class="steps"><div class="st rv"><b>Напишите нам</b><span>Сообщение в WhatsApp уже готово.</span></div><div class="st rv"><b>Выберите время</b><span>Подберём свободного барбера.</span></div><div class="st rv"><b>Приходите</b><span>Садитесь в кресло — остальное за нами.</span></div></div>
-</div></section>
-<section class="sec" id="contacts" style="padding-top:0"><div class="wrap">
- <div class="cbox rv">
-  <div><h2>Пора <em>подстричься</em></h2><p>Запишитесь сейчас, пока есть свободное время.</p>
-   <div class="ctas" style="margin-top:24px"><a class="btn" href="https://wa.me/996508196197?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%C2%ABVIP%20Barbershop%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43a9.38 9.38 0 0 1 9.42 9.44c0 5.2-4.23 9.43-9.43 9.43zm8.02-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.03-1.58a11.3 11.3 0 0 0 5.4 1.38h.01c6.25 0 11.33-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.02z"/></svg>Записаться в WhatsApp</a><a class="btn ghost" href="tel:+996508196197"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Позвонить</a></div></div>
-  <div class="rows">
-   <a class="row" href="https://2gis.kg/osh/firm/70000001113545421" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><div><small>Адрес · открыть в 2ГИС</small>Ош, Улица Курманжан датка, 115/3, 1 этаж</div></a>
-   <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><small>Часы работы</small>Ежедневно 10:00–22:00</div></div>
-   <a class="row" href="tel:+996508196197"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><div><small>Телефон</small>+996 508 196 197</div></a>
-   <a class="row" href="https://instagram.com/vip_barbershop.osh2" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><div><small>Instagram</small>@vip_barbershop.osh2</div></a>
+
+<!-- about -->
+<style>
+.ab{display:grid;gap:34px;align-items:center}
+.ab .pic{position:relative}
+.ab .pic .ph{aspect-ratio:4/5;border-radius:6px}
+.ab .pic .badge{position:absolute;right:-6px;bottom:24px;background:var(--gold);color:#0E0E0F;padding:16px 18px;border-radius:4px;font:700 15px/1.2 var(--head);text-transform:uppercase;letter-spacing:.04em}
+.ab h2{font-size:clamp(38px,8vw,64px);margin-bottom:22px}
+.ab p{color:#CFC8BB;margin:0 0 16px;font-size:17px}
+.pts{display:grid;gap:0;margin-top:26px;border-top:1px solid var(--line)}
+.pts div{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pts svg{grid-row:span 2;width:28px;height:28px;color:var(--gold)}
+.pts b{font-size:17px}
+.pts span{color:var(--mute);font-size:15px}
+@media(min-width:900px){.ab{grid-template-columns:1fr 1.1fr;gap:70px}}
+</style>
+<section class="sec" id="about"><div class="wrap ab">
+ <div class="pic rv"><div class="ph" style="background-image:url(https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=900&q=75)" role="img" aria-label="Барберское кресло у кирпичной стены"></div><div class="badge">2 филиала<br>в Оше</div></div>
+ <div class="rv">
+  <div class="eyebrow">О нас</div>
+  <h2>Место, куда хочется вернуться</h2>
+  <p>VIP Barbershop — это барбершоп на улице Курманжан Датка, где можно спокойно подстричься после работы или в выходной. Мы работаем каждый день до 22:00, чтобы вам не приходилось отпрашиваться.</p>
+  <p>Нам важно, чтобы стрижка выглядела хорошо не только в день визита, но и через неделю. Поэтому барбер всегда спросит, как вы укладываете волосы дома.</p>
+  <div class="pts">
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><b>До 22:00 каждый день</b><span>Удобно прийти после работы или учёбы.</span></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.2a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 8.5-8.5 8.4 8.4 0 0 1 8.5 8z"/></svg><b>Запись в WhatsApp</b><span>Напишите — предложим свободное время у барбера.</span></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"/></svg><b>Для всей семьи</b><span>Стрижём и взрослых, и детей.</span></div>
   </div>
  </div>
 </div></section>
+
+<!-- gallery -->
+<style>
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal .ph{border-radius:6px;aspect-ratio:1/1;transition:transform .8s var(--ease),filter .6s}
+.gal .ph:hover{transform:scale(1.02)}
+.gal .tall{grid-row:span 2;aspect-ratio:auto}
+.note{margin-top:16px;font-size:13px;color:var(--mute)}
+@media(min-width:900px){.gal{grid-template-columns:repeat(4,1fr)}}
+</style>
+<section class="sec" style="padding-top:0"><div class="wrap">
+ <div class="sh rv"><div><div class="eyebrow">Атмосфера</div><h2>Как у нас</h2></div><a class="btn line" href="https://instagram.com/vip_barbershop.osh2" target="_blank" rel="noopener">Instagram @vip_barbershop.osh2</a></div>
+ <div class="gal rv">
+  <div class="ph tall" style="background-image:url(https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=75)"></div>
+  <div class="ph" style="background-image:url(https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=75)"></div>
+  <div class="ph" style="background-image:url(https://images.unsplash.com/photo-1599011176306-4a96f1516d4d?auto=format&fit=crop&w=600&q=75)"></div>
+  <div class="ph" style="background-image:url(https://images.unsplash.com/photo-1536520002442-39764a41e987?auto=format&fit=crop&w=600&q=75)"></div>
+  <div class="ph" style="background-image:url(https://images.unsplash.com/photo-1621645582931-d1d3e6564943?auto=format&fit=crop&w=600&q=75)"></div>
+ </div>
+ <p class="note">Фото для примера. В рабочей версии здесь будут ваши работы и интерьер.</p>
+</div></section>
+
+<!-- steps -->
+<style>
+.steps{display:grid;gap:14px;counter-reset:s}
+.stp{padding:28px 24px;background:var(--bg2);border:1px solid var(--line);border-radius:6px}
+.stp::before{counter-increment:s;content:"0" counter(s);display:block;font:700 54px/1 var(--head);color:transparent;-webkit-text-stroke:1.2px var(--gold);margin-bottom:16px}
+.stp b{display:block;font:700 22px var(--head);text-transform:uppercase;margin-bottom:6px}
+.stp span{color:var(--mute)}
+@media(min-width:900px){.steps{grid-template-columns:repeat(3,1fr)}}
+</style>
+<section class="sec sty"><div class="wrap">
+ <div class="sh rv"><div><div class="eyebrow">Запись</div><h2>Три шага до стрижки</h2></div></div>
+ <div class="steps">
+  <div class="stp rv"><b>Напишите нам</b><span>Нажмите «Записаться» — WhatsApp откроется с готовым сообщением.</span></div>
+  <div class="stp rv"><b>Выберите время</b><span>Предложим свободные окна у барбера сегодня или на другой день.</span></div>
+  <div class="stp rv"><b>Приходите</b><span>Курманжан Датка, 115/3, 1 этаж. Садитесь в кресло — остальное за нами.</span></div>
+ </div>
+</div></section>
+
+<!-- faq -->
+<style>
+.faq{display:grid;gap:0;border-top:1px solid var(--line);max-width:860px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font-weight:700;font-size:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--gold);font-size:22px;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0 0 22px;color:var(--mute);max-width:720px}
+</style>
+<section class="sec" id="faq"><div class="wrap">
+ <div class="sh rv"><div><div class="eyebrow">Вопросы</div><h2>Часто спрашивают</h2></div></div>
+ <div class="faq rv">
+  <details><summary>Нужно ли записываться заранее?</summary><p>Лучше записаться: так вы придёте к своему времени и не будете ждать. Напишите в WhatsApp, и мы предложим свободные окна.</p></details>
+  <details><summary>Можно прийти без записи?</summary><p>Можно, если барбер свободен. Чтобы не ждать, перед выходом напишите нам и уточните, есть ли сейчас окно.</p></details>
+  <details><summary>Вы стрижёте детей?</summary><p>Да, детская стрижка — одна из наших услуг. Можно записать ребёнка вместе с папой на одно время.</p></details>
+  <details><summary>Сколько длится стрижка?</summary><p>Зависит от формы и длины волос. Точное время барбер подскажет при записи.</p></details>
+  <details><summary>Как вас найти?</summary><p>Ош, улица Курманжан Датка, 115/3, 1 этаж. Работаем каждый день с 10:00 до 22:00. У нас два филиала — уточните в WhatsApp, какой ближе к вам.</p></details>
+ </div>
+</div></section>
+
+<!-- contacts -->
+<style>
+.ct{display:grid;gap:18px}
+.cbox{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:30px 24px}
+.cbox h2{font-size:clamp(40px,9vw,70px);margin-bottom:14px}
+.cbox h2 em{font-style:normal;color:var(--gold)}
+.cbox>p{color:var(--mute);margin:0 0 22px}
+.row{display:grid;grid-template-columns:28px 1fr;gap:14px;padding:16px 0;border-top:1px solid var(--line);text-decoration:none}
+.row svg{width:22px;height:22px;color:var(--gold);margin-top:3px}
+.row small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.row div{font-weight:700;font-size:17px;line-height:1.4}
+.cbox .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.map{border-radius:6px;overflow:hidden;min-height:340px;background:var(--bg3);border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;filter:grayscale(1) invert(.9) contrast(.9)}
+@media(min-width:900px){.ct{grid-template-columns:1fr 1.15fr}}
+</style>
+<section class="sec" id="contacts" style="padding-top:0"><div class="wrap ct">
+ <div class="cbox rv">
+  <div class="eyebrow">Контакты</div>
+  <h2>Ждём вас <em>в кресле</em></h2>
+  <p>Напишите в WhatsApp — ответим и подберём удобное время.</p>
+  <a class="row" href="https://2gis.kg/osh/firm/70000001113545421" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><div><small>Адрес · открыть в 2ГИС</small>Ош, ул. Курманжан Датка, 115/3, 1 этаж</div></a>
+  <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><small>Часы работы</small>Ежедневно 10:00–22:00</div></div>
+  <a class="row" href="tel:+996508196197"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><div><small>Телефон и WhatsApp</small>+996 508 196 197</div></a>
+  <a class="row" href="https://instagram.com/vip_barbershop.osh2" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg><div><small>Instagram</small>@vip_barbershop.osh2</div></a>
+  <div class="btns"><a class="btn" data-wa="Здравствуйте! Хочу записаться на стрижку." href="#"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg>Записаться</a><a class="btn line" href="tel:+996508196197">Позвонить</a></div>
+ </div>
+ <div class="map rv"><iframe title="VIP Barbershop на карте" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%D0%9E%D1%88%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9A%D1%83%D1%80%D0%BC%D0%B0%D0%BD%D0%B6%D0%B0%D0%BD%20%D0%94%D0%B0%D1%82%D0%BA%D0%B0%20115%2F3&z=16&output=embed"></iframe></div>
+</div></section>
+
+<!-- footer -->
+<style>
+footer{border-top:1px solid var(--line);padding:34px 0 110px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(min-width:900px){footer{padding-bottom:34px}}
+</style>
 <footer><div class="wrap"><span>© 2026 VIP Barbershop · Ош</span><span>Демо-сайт · <a href="https://yusuf4ikkk.github.io/">Мухаммедюсуф Орунбеков</a></span></div></footer>
-<a class="fab" href="https://wa.me/996508196197?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%C2%ABVIP%20Barbershop%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F." aria-label="Записаться в WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43a9.38 9.38 0 0 1 9.42 9.44c0 5.2-4.23 9.43-9.43 9.43zm8.02-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.03-1.58a11.3 11.3 0 0 0 5.4 1.38h.01c6.25 0 11.33-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.02z"/></svg></a>
+
+<!-- mobile bar -->
+<style>
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:grid;grid-template-columns:1fr auto;gap:8px;transform:translateY(140%);transition:transform .5s var(--ease)}
+.mbar.on{transform:none}
+.mbar a{min-height:54px;border-radius:6px;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;text-decoration:none;font-size:15px;text-transform:uppercase;letter-spacing:.04em}
+.mbar .w{background:var(--wa);color:#fff}
+.mbar .c{background:var(--ink);color:#0E0E0F;width:54px}
+.mbar svg{width:22px;height:22px}
+@media(min-width:900px){.mbar{display:none}}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.video .rv{opacity:1;transform:none;transition:none}.video .hdr{position:relative}.video .mbar{display:none}.video .hero .bgimg{animation:none;transform:none}
+</style>
+<div class="mbar" id="mbar">
+ <a class="w" data-wa="Здравствуйте! Хочу записаться на стрижку." href="#"><svg viewBox="0 0 24 24" fill="currentColor"><use href="#wa"/></svg>Записаться</a>
+ <a class="c" href="tel:+996508196197" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43a9.38 9.38 0 0 1 9.42 9.44c0 5.2-4.23 9.43-9.43 9.43zm8.02-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.03-1.58a11.3 11.3 0 0 0 5.4 1.38h.01c6.25 0 11.33-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.02z"/></symbol></svg>
+
 <script>
-(function(){var els=document.querySelectorAll('.rv');if(document.documentElement.classList.contains('video')||!('IntersectionObserver' in window)){els.forEach(function(x){x.classList.add('in')});return}
-var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(x){io.observe(x)})})();
+{
+const WA='996508196197';
+if(/[?&]video=1/.test(location.search))document.documentElement.classList.add('video');
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+const els=document.querySelectorAll('.rv');
+if(document.documentElement.classList.contains('video')||!('IntersectionObserver' in window)){els.forEach(x=>x.classList.add('in'))}
+else{const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px'});els.forEach(x=>io.observe(x))}
+const bar=document.getElementById('mbar');
+const onScroll=()=>bar.classList.toggle('on',scrollY>window.innerHeight*.6);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const rail=document.getElementById('rail');
+const step=()=>rail.firstElementChild.getBoundingClientRect().width+14;
+document.getElementById('prev').addEventListener('click',()=>rail.scrollBy({left:-step(),behavior:'smooth'}));
+document.getElementById('next').addEventListener('click',()=>rail.scrollBy({left:step(),behavior:'smooth'}));
+}
 </script>
-</body></html>
+</body>
+</html>
