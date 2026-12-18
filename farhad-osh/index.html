@@ -121,13 +121,41 @@ footer{padding:30px 0 110px;color:var(--mute);font-size:14px}footer .w{display:f
  .mb .btn{height:52px}}
 
 @media(max-width:860px){.facts b{font-size:17px;white-space:nowrap}}
+
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+header.sc{box-shadow:0 10px 30px -20px rgba(43,27,15,.4)}
+.steam{position:absolute;left:25%;width:50%;top:-14%;height:30%;z-index:3;fill:none;stroke:rgba(43,27,15,.25);stroke-width:3;stroke-linecap:round;overflow:visible}
+.steam path{stroke-dasharray:60 200;animation:sm 4s ease-in-out infinite;opacity:0}
+.steam path:nth-child(2){animation-delay:1.2s}.steam path:nth-child(3){animation-delay:2.4s}
+@keyframes sm{0%{stroke-dashoffset:200;opacity:0}30%{opacity:1}100%{stroke-dashoffset:-60;opacity:0}}
+.ring2{position:absolute;inset:0;width:100%;height:100%;animation:spin 60s linear infinite reverse;z-index:1}
+.plate .ring{z-index:0}.plate .ph{z-index:2}
+.plate .ph{transition:transform .8s}.plate:hover .ph{transform:scale(1.03) rotate(-2deg)}
+.stg{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:28px;background:var(--paper);overflow:hidden}
+.stg div{padding:28px 24px;position:relative}.stg div+div{border-left:1px dashed var(--line)}
+.stg svg{width:54px;height:54px;fill:none;stroke:var(--cob);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.stg i{position:absolute;right:20px;top:18px;font:400 54px/1 Prata,serif;font-style:normal;color:rgba(168,70,31,.18)}
+.stg b{display:block;font:400 26px/1.1 Prata,serif;margin:14px 0 8px}.stg span{color:var(--mute);font-size:15px}
+.menu::before,.menu::after{content:"";position:absolute;width:70px;height:70px;border:2px solid var(--gold);pointer-events:none}
+.menu::before{left:14px;top:14px;border-right:0;border-bottom:0;border-radius:18px 0 0 0;height:70px}
+.menu::after{right:14px;bottom:14px;border-left:0;border-top:0;border-radius:0 0 18px 0;height:70px;left:auto;top:auto}
+.mi{transition:background .3s}.mi:hover{background:rgba(217,164,65,.08)}
+.mi button{transition:background .3s,color .3s,transform .25s}.mi button:active{transform:scale(.85)}
+.seat{transition:border-color .3s,box-shadow .3s,transform .3s}.seat:hover{transform:translateY(-3px)}
+.seat svg{transition:transform .5s cubic-bezier(.34,1.56,.64,1)}.seat[aria-pressed=true] svg{transform:scale(1.12) rotate(-4deg)}
+.tg button,.chip{transition:background .3s,color .3s,border-color .3s,transform .2s}.tg button:active,.chip:active{transform:scale(.96)}
+#pplN{display:inline-block}#pplN.bump{animation:bp .4s cubic-bezier(.34,1.56,.64,1)}@keyframes bp{from{transform:scale(.8)}}
+
+.addr{position:relative}.addr::before{content:"";position:absolute;left:0;right:0;top:0;height:28px;background:inherit;opacity:.0}
+@media(max-width:860px){.stg{grid-template-columns:1fr 1fr;border-radius:22px}.stg div{padding:20px 16px}.stg div:nth-child(3){border-left:0}.stg div:nth-child(n+3){border-top:1px dashed var(--line)}.stg b{font-size:21px}.stg span{font-size:13.5px}.stg svg{width:42px;height:42px}.stg i{font-size:40px}.menu::before,.menu::after{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){.steam path,.ring2{animation:none}}
 </style></head><body>
 <header><div class="w"><nav><a href="#calc">Плов на компанию</a><a href="#menu">Меню</a><a href="#seats">Где сесть</a></nav>
  <a class="logo" href="#top">Фархад<small>чайхана · Ош</small></a>
  <div class="r"><span class="st" id="st"></span><a class="btn" href="#order">Заказать</a></div></div></header>
 
-<section class="hero" id="top"><div class="w"><span class="k">Чайхана на Мамырова, 83</span><h1>Плов, шорпо и чай на веранде</h1></div>
- <div class="plate"><svg class="ring" viewBox="0 0 400 400" aria-hidden="true" id="ring"></svg>
+<section class="hero" id="top"><div class="w"><span class="k">Чайхана на Мамырова, 83</span><h1 data-split>Плов, шорпо и чай на веранде</h1></div>
+ <div class="plate"><svg class="steam" viewBox="0 0 200 120" aria-hidden="true"><path d="M60 110c-14-18 14-30 0-50s10-32 0-50"/><path d="M100 110c-14-18 14-30 0-50s10-32 0-50"/><path d="M140 110c-14-18 14-30 0-50s10-32 0-50"/></svg><svg class="ring2" viewBox="0 0 400 400" aria-hidden="true" id="ring2"></svg><svg class="ring" viewBox="0 0 400 400" aria-hidden="true" id="ring"></svg>
   <div class="ph" style="background-image:url(https://images.unsplash.com/photo-1785571903557-dce44dcf3eab?auto=format&fit=crop&w=700&h=700&q=75)" role="img" aria-label="Плов"></div></div>
  <div class="under"><div class="w"><p>Большой зал до 150 гостей, летняя веранда и кабинки. Посчитайте плов на компанию — привезём домой или накроем стол к вашему приходу.</p>
   <div class="cta"><a class="btn" href="#calc">Посчитать на компанию</a><a class="btn l" href="#menu">Открыть меню</a></div>
@@ -144,6 +172,14 @@ footer{padding:30px 0 110px;color:var(--mute);font-size:14px}footer .w{display:f
   <div class="set" id="set"></div></div>
 </div></section>
 
+<section class="sec stages" style="padding-top:0"><div class="w">
+ <div class="ti"><span class="k">Как рождается плов</span><h2>Четыре этапа в казане</h2><p>Настоящий плов не торопят — его собирают слоями, а потом дают потомиться.</p></div>
+ <div class="stg" data-stagger=".14">
+  <div><svg viewBox="0 0 64 64"><path d="M8 30h48l-4 18a8 8 0 0 1-8 6H20a8 8 0 0 1-8-6z"/><path d="M22 22c0-4 4-4 4-8M32 22c0-4 4-4 4-8M42 22c0-4 4-4 4-8"/></svg><i>1</i><b>Зирвак</b><span>Мясо и лук обжаривают в масле до золотой корочки.</span></div>
+  <div><svg viewBox="0 0 64 64"><path d="M18 46 46 18"/><path d="M42 14c6-2 10 2 8 8"/><path d="M14 50c4 2 8 0 10-4"/></svg><i>2</i><b>Морковь</b><span>Нарезанную соломкой морковь томят с мясом и специями.</span></div>
+  <div><svg viewBox="0 0 64 64"><circle cx="22" cy="28" r="3"/><circle cx="34" cy="24" r="3"/><circle cx="44" cy="32" r="3"/><circle cx="28" cy="38" r="3"/><circle cx="40" cy="42" r="3"/><path d="M10 50h44"/></svg><i>3</i><b>Рис</b><span>Рис выкладывают ровным слоем поверх и заливают водой.</span></div>
+  <div><svg viewBox="0 0 64 64"><circle cx="32" cy="34" r="18"/><path d="M32 22v12l8 5"/><path d="M26 10h12"/></svg><i>4</i><b>Томление</b><span>Казан закрывают — рис доходит на пару и впитывает аромат.</span></div>
+ </div></div></section>
 <section class="sec" id="menu" style="padding-top:0"><div class="w">
  <div class="ti"><span class="k">Меню</span><h2>Дастархан</h2><p>Отмечайте блюда — они попадут в заказ ниже.</p></div>
  <div class="menu rv" id="mn"></div>
@@ -176,6 +212,7 @@ footer{padding:30px 0 110px;color:var(--mute);font-size:14px}footer .w{display:f
 <div class="mb"><a class="btn" href="#calc">Плов на компанию</a><a class="btn c" href="tel:+996771844857" style="flex:0 0 auto">Звонок</a></div>
 <div class="toast" id="toast"></div>
 <script src="../demo/_assets/pilot-util.js"></script>
+<script src="../demo/_assets/pilot-motion.js"></script>
 <script>
 (()=>{
 const $=s=>document.querySelector(s),WA='996771844857';
@@ -185,7 +222,7 @@ $('#st').textContent=U.open(600,1320)?'Открыто до 22:00':'Открое�
 let s='<circle cx="200" cy="200" r="198" fill="#FFFBF3"/><circle cx="200" cy="200" r="190" fill="none" stroke="#1F3B73" stroke-width="3"/>';
 for(let i=0;i<24;i++){const a=i*15;s+=`<g transform="rotate(${a} 200 200)"><path d="M200 18 C214 40 214 60 200 78 C186 60 186 40 200 18Z" fill="${i%2?'#A8461F':'#1F3B73'}"/><circle cx="200" cy="92" r="4" fill="#D9A441"/></g>`}
 for(let i=0;i<48;i++){s+=`<g transform="rotate(${i*7.5} 200 200)"><circle cx="200" cy="10" r="2.4" fill="#1F3B73"/></g>`}
-$('#ring').innerHTML=s;
+$('#ring').innerHTML=s;let s2='';for(let i=0;i<36;i++)s2+=`<g transform="rotate(${i*10} 200 200)"><path d="M200 102 l4 8 -4 8 -4 -8z" fill="#D9A441" opacity=".85"/></g>`;$('#ring2').innerHTML=s2;
 /* калькулятор */
 const KIND=[['Праздничный (девзира)',280],['Ошский классический',240]];
 const ADD=[['Казы',180,'порция на 4'],['Перепелиные яйца',60,'5 шт. на 2'],['Соленья',150,'тарелка на 4'],['Шашлык каждому',200,'по шампуру']];
@@ -201,7 +238,7 @@ function calc(){const n=+$('#ppl').value;$('#pplN').textContent=n;$('#pplW').tex
  set=[[`${KIND[kind][0].split(' ')[0]} плов × ${n}`,KIND[kind][1]*n],[`Ачичук × ${ach}`,90*ach],[`Лепёшки × ${lep}`,30*lep],[`Чай, чайник × ${tea}`,60*tea]];
  ADD.forEach(([a,p,u])=>{if(!adds.has(a))return;const q=a==='Шашлык каждому'?n:a==='Перепелиные яйца'?Math.ceil(n/2):Math.ceil(n/4);set.push([`${a} × ${q}`,p*q])});
  const t=set.reduce((s,x)=>s+x[1],0);
- $('#set').innerHTML=`<h3>Набор на ${n} ${word(n)}</h3>`+set.map(([a,p])=>`<div><span>${a}</span><b>${U.fmt(p)}</b></div>`).join('')+`<div class="t"><span>Примерно</span><b>${U.fmt(t)}</b></div><button class="btn" type="button" id="toOrder" style="width:100%;margin-top:14px">Добавить набор в заказ</button>`;
+ $('#set').innerHTML=`<h3>Набор на ${n} ${word(n)}</h3>`+set.map(([a,p])=>`<div><span>${a}</span><b>${U.fmt(p)}</b></div>`).join('')+`<div class="t"><span>Примерно</span><b id="calcT"></b></div><button class="btn" type="button" id="toOrder" style="width:100%;margin-top:14px">Добавить набор в заказ</button>`;const ct=$('#calcT');ct._v=window._lastT||0;M_count(ct,t,U.fmt);window._lastT=t;$('#pplN').classList.remove('bump');void $('#pplN').offsetWidth;$('#pplN').classList.add('bump');
 }
 $('#ppl').oninput=calc;calc();
 let useSet=false;
