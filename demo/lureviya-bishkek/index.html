@@ -90,15 +90,40 @@ th{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute
 td:first-child{font-weight:700}
 .note{font-size:13px;color:var(--mute);margin-top:12px}
 /* contacts */
-.cont{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:stretch}
-.cont dl{display:grid;gap:22px;margin:26px 0 30px}
-.cont dt{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
-.cont dd{font:600 20px/1.35 var(--body);margin-top:4px}
-#contacts h2{font-family:var(--body);font-weight:700;font-size:clamp(32px,4.4vw,48px);letter-spacing:-.01em}
-#contacts h2 em{font-style:normal}
-.cont .acts{display:flex;gap:10px;flex-wrap:wrap}
-.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:380px}
-.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(1) invert(.9) contrast(.9)}
+#contacts{background:radial-gradient(120% 80% at 85% 0%,#1d1b18 0%,#111 55%,#0B0B0B 100%)}
+#contacts h2{font-family:var(--body);font-weight:800;font-size:clamp(34px,5vw,58px);letter-spacing:-.02em;line-height:1.05}
+.chead{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.chead .sub{max-width:380px}
+.cgrid{display:grid;grid-template-columns:1fr 1.15fr;gap:16px}
+.cphoto{position:relative;border-radius:26px;overflow:hidden;min-height:520px}
+.cphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.cphoto:hover img{transform:scale(1.04)}
+.cphoto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.85) 100%)}
+.cin{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:28px;display:flex;flex-direction:column;align-items:flex-start}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.2);padding:7px 12px;border-radius:999px}
+.pill svg{width:14px;height:14px}
+.cin b{font:800 clamp(38px,4.6vw,56px)/1 var(--body);letter-spacing:-.02em;margin:16px 0 6px}
+.city{color:#D7D2CA;margin-bottom:20px}
+.cin .btn .ar{width:16px;height:16px}
+.ctiles{display:grid;grid-template-rows:auto auto 1fr;gap:16px}
+.tile{position:relative;display:flex;align-items:center;gap:18px;padding:22px 24px;border-radius:22px;background:rgba(255,255,255,.04);border:1px solid var(--line);overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s,background .3s}
+a.tile:hover{transform:translateY(-3px);background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.28)}
+.tile .ic{flex:none;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;color:#fff}
+.tile .ic svg{width:26px;height:26px}
+.tile.wa .ic{background:#25D366;box-shadow:0 8px 24px rgba(37,211,102,.3)}
+.tile.ig .ic{background:linear-gradient(45deg,#F9CE34,#EE2A7B 50%,#6228D7);box-shadow:0 8px 24px rgba(238,42,123,.28)}
+.tile .tx{display:flex;flex-direction:column;min-width:0}
+.tile small{font-size:13px;color:var(--mute)}
+.tile b{font-size:clamp(19px,2vw,24px);font-weight:700;letter-spacing:.01em;margin-top:2px}
+.tile .ar{width:22px;height:22px;margin-left:auto;flex:none;color:var(--mute);transition:transform .3s,color .3s}
+a.tile:hover .ar{transform:translate(3px,-3px);color:var(--ink)}
+.tile.wa::before{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,rgba(37,211,102,.18),transparent 70%)}
+.tile.ig::before{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,rgba(238,42,123,.18),transparent 70%)}
+.mapt{padding:0;min-height:260px;display:block}
+.mapt iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.9) brightness(.95)}
+.mapbtn{position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:999px;background:var(--ink);color:#0B0B0B;font-size:13px;font-weight:700}
+.mapbtn svg{width:16px;height:16px}
+@media(max-width:900px){.cgrid{grid-template-columns:1fr}.cphoto{min-height:440px}.tile{padding:18px}.tile .ic{width:48px;height:48px;border-radius:14px}}
 footer{border-top:1px solid var(--line);padding:30px 0 100px;font-size:13px;color:var(--mute)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 /* sheet */
@@ -129,7 +154,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  .item .row{flex-direction:column;align-items:stretch}
  .item .btn{width:100%}
  .sizes button{width:auto;flex:1}
- .about,.cont{grid-template-columns:1fr}
+ .about{grid-template-columns:1fr}
  .steps{grid-template-columns:1fr}
  .sec{padding:70px 0}
 }
@@ -190,13 +215,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  <p class="note">Размеры ориентировочные: посадка зависит от модели. Уточните у нас перед заказом.</p>
 </div></section>
 
-<section class="sec band" id="contacts"><div class="wrap cont">
- <div>
-  <span class="kick rv">Контакты</span><h2 class="rv">Ждём вас <em>в ателье</em></h2>
-  <dl class="rv"><div><dt>Адрес</dt><dd>Бишкек, Киевская 67</dd></div><div><dt>Instagram</dt><dd><a href="https://instagram.com/lureviya" target="_blank" rel="noopener">@lureviya</a></dd></div><div><dt>WhatsApp</dt><dd class="num"><a href="https://wa.me/996552373735" target="_blank" rel="noopener">+996 552 373 735</a></dd></div></dl>
-  <div class="acts rv"><a class="btn" href="https://wa.me/996552373735" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost" href="https://ig.me/m/lureviya" target="_blank" rel="noopener">Директ</a><a class="btn ghost" href="https://2gis.kg/bishkek/search/%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2067" target="_blank" rel="noopener">Маршрут</a></div>
+<section class="sec band" id="contacts"><div class="wrap">
+ <div class="chead"><div><span class="kick rv">Контакты</span><h2 class="rv">Ждём вас в ателье</h2></div><p class="sub rv">Приходите примерить, или напишите нам: подскажем по размеру, наличию и доставке.</p></div>
+ <div class="cgrid">
+  <div class="cphoto rv"><img src="img/p6.jpg" alt="LUREVIYA: кожаный комбинезон" loading="lazy">
+   <div class="cin"><span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Швейное ателье</span><b>Киевская 67</b><span class="city">Бишкек, Кыргызстан</span>
+   <a class="btn" href="https://2gis.kg/bishkek/search/%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2067" target="_blank" rel="noopener">Построить маршрут <svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></div>
+  <div class="ctiles">
+   <a class="tile wa rv" href="https://wa.me/996552373735" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43a9.38 9.38 0 0 1 9.42 9.44c0 5.2-4.23 9.43-9.43 9.43zm8.02-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.03-1.58a11.3 11.3 0 0 0 5.4 1.38h.01c6.25 0 11.33-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.02z"/></svg></span><span class="tx"><small>WhatsApp · заказы и вопросы</small><b>+996 552 373 735</b></span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+   <a class="tile ig rv" href="https://ig.me/m/lureviya" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor"/></svg></span><span class="tx"><small>Instagram · новинки и директ</small><b>@lureviya</b></span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+   <div class="tile mapt rv"><iframe title="Карта: Бишкек, Киевская 67" loading="lazy" src="https://www.google.com/maps?q=%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA,+%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+67&output=embed"></iframe><a class="mapbtn" href="https://2gis.kg/bishkek/search/%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2067" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Открыть в 2ГИС</a></div>
+  </div>
  </div>
- <div class="map rv"><iframe title="Карта: Бишкек, Киевская 67" loading="lazy" src="https://www.google.com/maps?q=%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA,+%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+67&output=embed"></iframe></div>
 </div></section>
 </main>
 
