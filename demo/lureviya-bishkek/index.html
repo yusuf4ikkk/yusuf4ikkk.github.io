@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LUREVIYA — дизайнерская женская одежда собственного производства, Бишкек</title>
+<meta name="description" content="Лимитированная дизайнерская одежда собственного производства. Двойки, тренчи, кожа и верхняя одежда. Бишкек, Киевская 67. Заказ в WhatsApp и Instagram.">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#0B0B0B">
+<meta property="og:title" content="LUREVIYA — limited designer clothing"><meta property="og:description" content="Женская одежда собственного производства. Бишкек, Киевская 67."><meta property="og:image" content="img/p1.jpg">
+<link rel="stylesheet" href="../_fonts/fonts.css">
+<style>
+:root{--bg:#0B0B0B;--s1:#141414;--ink:#F4F1EC;--mute:#9C978F;--line:rgba(255,255,255,.12);--head:'Cormorant Garamond',Georgia,serif;--body:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.demo{background:#F4F1EC;color:#0B0B0B;font-size:12px;text-align:center;padding:6px 12px}
+.demo a{text-decoration:underline}
+.hdr{position:sticky;top:0;z-index:20;background:rgba(11,11,11,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:transform .35s}
+.hdr.hide{transform:translateY(-100%)}
+.hdr .wrap{display:flex;align-items:center;gap:28px;height:62px}
+.logo{font:500 24px/1 var(--head);letter-spacing:.32em;margin-right:auto}
+.nav{display:flex;gap:26px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 22px;border-radius:999px;background:var(--ink);color:#0B0B0B;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;transition:opacity .2s,transform .2s}
+.btn:hover{opacity:.88}.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn svg{width:18px;height:18px}
+/* hero */
+.hero{position:relative;height:min(88vh,820px);min-height:560px;display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:4px;overflow:hidden}
+.hero figure{position:relative;overflow:hidden}
+.hero figure img{width:100%;height:100%;object-fit:cover;filter:grayscale(.15) contrast(1.05);transform:scale(1.04);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.05) 40%,rgba(0,0,0,.78) 100%);pointer-events:none}
+.hero .cap{position:absolute;left:0;right:0;bottom:56px;z-index:2;text-align:center;padding:0 20px}
+.hero .lbl{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#D9D4CC}
+.hero h1{font:500 clamp(56px,11vw,150px)/.9 var(--head);letter-spacing:.14em;margin:14px 0 10px;padding-left:.14em}
+.hero p{font:italic 500 clamp(18px,2.2vw,24px)/1.3 var(--head);color:#E8E3DB}
+.hero .cta{display:flex;gap:12px;justify-content:center;margin-top:26px;flex-wrap:wrap}
+/* marquee */
+.marq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:14px 0;font:italic 500 20px var(--head);color:var(--mute)}
+.marq div{display:inline-block;animation:mq 28s linear infinite}
+.marq span{margin:0 28px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* sections */
+.sec{padding:96px 0}
+.kick{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--mute)}
+h2{font:500 clamp(38px,5.4vw,64px)/1.02 var(--head);margin:10px 0 14px}
+h2 em{font-style:italic}
+.sub{color:var(--mute);max-width:560px}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--line);font-size:13px;color:var(--mute);transition:.2s}
+.filters button[aria-pressed=true]{background:var(--ink);color:#0B0B0B;border-color:var(--ink);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 20px}
+.item{display:flex;flex-direction:column}
+.item.off{display:none}
+.item .ph{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:18px;background:var(--s1)}
+.item .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.item:hover .ph img{transform:scale(1.05)}
+.tag{position:absolute;top:14px;left:14px;background:rgba(11,11,11,.7);backdrop-filter:blur(6px);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+.item h3{font:500 26px/1.15 var(--head);margin:16px 0 4px}
+.item .d{color:var(--mute);font-size:14px}
+.sizes{display:flex;gap:6px;margin:14px 0}
+.sizes button{width:42px;height:36px;border-radius:10px;border:1px solid var(--line);font-size:13px;font-weight:600;color:var(--mute)}
+.sizes button[aria-pressed=true]{border-color:var(--ink);color:var(--ink);background:rgba(255,255,255,.06)}
+.item .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}
+.price{font-size:14px;color:var(--mute)}
+.item .btn{height:42px;padding:0 18px}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.about .pics img{border-radius:18px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.about .pics img:nth-child(2){margin-top:48px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:34px}
+.facts div{background:var(--bg);padding:20px}
+.facts b{display:block;font:500 30px/1 var(--head);margin-bottom:6px}
+.facts span{font-size:13px;color:var(--mute)}
+/* steps */
+.band{background:var(--s1);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.step{border-top:1px solid var(--ink);padding-top:20px}
+.step i{font:italic 500 44px/1 var(--head);color:var(--mute)}
+.step h3{font:500 24px var(--head);margin:10px 0 6px}
+.step p{color:var(--mute);font-size:15px}
+table{width:100%;border-collapse:collapse;margin-top:44px;font-size:15px}
+th,td{padding:14px 10px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:600}
+td:first-child{font-weight:700}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+/* contacts */
+.cont{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:stretch}
+.cont dl{display:grid;gap:22px;margin:26px 0 30px}
+.cont dt{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.cont dd{font:500 24px/1.3 var(--head);margin-top:4px}
+.cont .acts{display:flex;gap:10px;flex-wrap:wrap}
+.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(1) invert(.9) contrast(.9)}
+footer{border-top:1px solid var(--line);padding:30px 0 100px;font-size:13px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+/* sheet */
+.sheet{position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.6)}
+.sheet.on{display:flex}
+.sheet .box{width:min(480px,100%);background:#151515;border:1px solid var(--line);border-radius:26px 26px 0 0;padding:26px 24px 30px;animation:up .3s cubic-bezier(.2,.8,.2,1)}
+@media(min-width:700px){.sheet{align-items:center}.sheet .box{border-radius:26px}}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.sheet h3{font:500 30px var(--head)}
+.sheet p{color:var(--mute);font-size:14px;margin:4px 0 18px}
+.sheet .msg{background:#0B0B0B;border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px;margin-bottom:18px;white-space:pre-line}
+.sheet .btn{width:100%;margin-top:10px}
+.x{position:absolute;right:20px;top:18px;font-size:26px;color:var(--mute)}
+.sheet .box{position:relative}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ink);color:#0B0B0B;padding:12px 18px;border-radius:999px;font-size:14px;font-weight:600;z-index:60;transition:.3s;pointer-events:none}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.fab svg{width:28px;height:28px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media(max-width:900px){
+ .nav{display:none}
+ .hero{grid-template-columns:1fr;height:82vh}
+ .hero figure:not(.main){display:none}.hero .cta{gap:8px}.hero .cta .btn{padding:0 14px;font-size:12px}
+ .grid{grid-template-columns:1fr 1fr;gap:26px 12px}
+ .item h3{font-size:21px}
+ .item .row{flex-direction:column;align-items:stretch}
+ .item .btn{width:100%}
+ .sizes button{width:auto;flex:1}
+ .about,.cont{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr}
+ .sec{padding:70px 0}
+}
+@media(max-width:520px){.wrap{padding:0 16px}.hdr .btn{height:38px;padding:0 14px}.facts{grid-template-columns:1fr}.facts div{padding:16px}.item .ph{border-radius:14px}.tag{top:10px;left:10px;font-size:10px}.hero .cap{bottom:40px}}
+</style>
+</head><body>
+<div class="demo">Демо-сайт для «LUREVIYA» · подготовил Мухаммедюсуф Орунбеков · <a href="https://yusuf4ikkk.github.io/">портфолио</a></div>
+<header class="hdr" id="hdr"><div class="wrap">
+ <a class="logo" href="#top" aria-label="LUREVIYA — наверх">LUREVIYA</a>
+ <nav class="nav" aria-label="Разделы"><a href="#catalog">Каталог</a><a href="#about">О бренде</a><a href="#order">Как заказать</a><a href="#contacts">Контакты</a></nav>
+ <a class="btn" href="#catalog">Заказать</a>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-label="LUREVIYA">
+ <figure class="main"><img src="img/p1.jpg" alt="Чёрная двойка LUREVIYA: худи и джоггеры"></figure>
+ <figure><img src="img/p5.jpg" alt="Двубортный тренч с поясом"></figure>
+ <figure><img src="img/p6.jpg" alt="Кожаный комбинезон"></figure>
+ <div class="cap">
+  <span class="lbl">Женская одежда · Бишкек</span>
+  <h1>LUREVIYA</h1>
+  <p>limited designer clothing of its own production</p>
+  <div class="cta"><a class="btn" href="#catalog">Смотреть коллекцию</a><a class="btn ghost" href="#contacts">Киевская 67</a></div>
+ </div>
+</section>
+
+<div class="marq" aria-hidden="true"><div><span>двойки</span>✦<span>тренчи</span>✦<span>кожа</span>✦<span>шубки</span>✦<span>своё производство</span>✦<span>limited</span>✦<span>двойки</span>✦<span>тренчи</span>✦<span>кожа</span>✦<span>шубки</span>✦<span>своё производство</span>✦<span>limited</span>✦</div></div>
+
+<section class="sec" id="catalog"><div class="wrap">
+ <div class="head">
+  <div><span class="kick rv">Коллекция</span><h2 class="rv">Выберите <em>модель</em></h2><p class="sub rv">Выберите размер и нажмите «Заказать»: заявка с моделью и размером уйдёт в WhatsApp или директ.</p></div>
+  <div class="filters rv" role="group" aria-label="Фильтр"><button aria-pressed="true" data-f="all">Все</button><button aria-pressed="false" data-f="set">Двойки</button><button aria-pressed="false" data-f="outer">Верхняя одежда</button><button aria-pressed="false" data-f="leather">Кожа</button></div>
+ </div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="sec band" id="about"><div class="wrap about">
+ <div class="pics rv"><img src="img/p3.jpg" alt="Двойки LUREVIYA в студии" loading="lazy"><img src="img/p2.jpg" alt="Куртки с меховым капюшоном" loading="lazy"></div>
+ <div>
+  <span class="kick rv">О бренде</span>
+  <h2 class="rv">Своё ателье. <em>Ограниченные</em> партии.</h2>
+  <p class="sub rv">Мы сами придумываем и шьём каждую модель в своём швейном ателье в Бишкеке. Выпускаем небольшими тиражами, чтобы вещь оставалась особенной.</p>
+  <div class="facts rv"><div><b>Limited</b><span>небольшие тиражи</span></div><div><b>Ателье</b><span>своё производство</span></div><div><b>4 000+</b><span>подписчиц в Instagram</span></div></div>
+ </div>
+</div></section>
+
+<section class="sec" id="order"><div class="wrap">
+ <span class="kick rv">Как заказать</span><h2 class="rv">Три <em>шага</em></h2>
+ <div class="steps">
+  <div class="step rv"><i>01</i><h3>Выберите модель</h3><p>Отметьте размер в каталоге. Если сомневаетесь, сверьтесь с таблицей ниже.</p></div>
+  <div class="step rv"><i>02</i><h3>Напишите нам</h3><p>Кнопка «Заказать» откроет WhatsApp или директ с готовым сообщением.</p></div>
+  <div class="step rv"><i>03</i><h3>Получите заказ</h3><p>Заберите в ателье на Киевской 67 или договоритесь с нами о доставке.</p></div>
+ </div>
+ <table class="rv"><caption class="kick" style="text-align:left;caption-side:top">Таблица размеров</caption>
+  <thead><tr><th>Размер</th><th>RU</th><th>Грудь, см</th><th>Талия, см</th><th>Бёдра, см</th></tr></thead>
+  <tbody><tr><td>XS</td><td>40–42</td><td>80–84</td><td>62–66</td><td>88–92</td></tr><tr><td>S</td><td>42–44</td><td>84–88</td><td>66–70</td><td>92–96</td></tr><tr><td>M</td><td>44–46</td><td>88–92</td><td>70–74</td><td>96–100</td></tr><tr><td>L</td><td>46–48</td><td>92–96</td><td>74–78</td><td>100–104</td></tr></tbody>
+ </table>
+ <p class="note">Размеры ориентировочные: посадка зависит от модели. Уточните у нас перед заказом.</p>
+</div></section>
+
+<section class="sec band" id="contacts"><div class="wrap cont">
+ <div>
+  <span class="kick rv">Контакты</span><h2 class="rv">Ждём вас <em>в ателье</em></h2>
+  <dl class="rv"><div><dt>Адрес</dt><dd>Бишкек, Киевская 67</dd></div><div><dt>Instagram</dt><dd><a href="https://instagram.com/lureviya" target="_blank" rel="noopener">@lureviya</a></dd></div><div><dt>WhatsApp</dt><dd><a href="https://wa.me/996552373735" target="_blank" rel="noopener">+996 552 373 735</a></dd></div></dl>
+  <div class="acts rv"><a class="btn" href="https://wa.me/996552373735" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost" href="https://ig.me/m/lureviya" target="_blank" rel="noopener">Директ</a><a class="btn ghost" href="https://2gis.kg/bishkek/search/%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2067" target="_blank" rel="noopener">Маршрут</a></div>
+ </div>
+ <div class="map rv"><iframe title="Карта: Бишкек, Киевская 67" loading="lazy" src="https://www.google.com/maps?q=%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA,+%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+67&output=embed"></iframe></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© LUREVIYA · Бишкек</span><span>Сайт: Мухаммедюсуф Орунбеков</span></div></footer>
+
+<a class="fab" href="https://wa.me/996552373735" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43a9.38 9.38 0 0 1 9.42 9.44c0 5.2-4.23 9.43-9.43 9.43zm8.02-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.03-1.58a11.3 11.3 0 0 0 5.4 1.38h.01c6.25 0 11.33-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.02z"/></svg></a>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t"><div class="box">
+ <button class="x" id="sh-x" aria-label="Закрыть">×</button>
+ <h3 id="sh-t">Заказ</h3><p>Сообщение уже готово, осталось отправить.</p>
+ <div class="msg" id="sh-msg"></div>
+ <a class="btn" id="sh-wa" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+ <button class="btn ghost" id="sh-ig">Скопировать и открыть директ</button>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const WA='996552373735', IG='lureviya';
+const ITEMS=[
+ {id:'black',cat:'set',img:'p1',t:'Двойка «Black»',d:'Укороченное худи и джоггеры, плотный трикотаж',tag:'Хит'},
+ {id:'milk',cat:'set',img:'p3',t:'Двойка «Milk & Black»',d:'Худи на молнии и широкие брюки, два цвета',tag:'Новинка'},
+ {id:'trench',cat:'outer',img:'p5',t:'Тренч двубортный',d:'Укороченный, с поясом и цепочкой'},
+ {id:'fur',cat:'outer',img:'p2',t:'Куртка с меховым капюшоном',d:'Белая, синяя и розовая',tag:'Зима'},
+ {id:'jacket',cat:'leather',img:'p4',t:'Кожаная куртка oversize',d:'Объёмные рукава, высокий ворот'},
+ {id:'overall',cat:'leather',img:'p6',t:'Кожаный комбинезон',d:'С поясом и карманами-карго',tag:'Limited'}
+];
+const SIZES=['XS','S','M','L'];
+const grid=document.getElementById('grid');
+grid.innerHTML=ITEMS.map(i=>`<article class="item rv" data-cat="${i.cat}">
+ <div class="ph"><img src="img/${i.img}.jpg" alt="${i.t}" loading="lazy">${i.tag?`<span class="tag">${i.tag}</span>`:''}</div>
+ <h3>${i.t}</h3><p class="d">${i.d}</p>
+ <div class="sizes" role="group" aria-label="Размер: ${i.t}">${SIZES.map(s=>`<button aria-pressed="${s==='S'}" data-s="${s}">${s}</button>`).join('')}</div>
+ <div class="row"><span class="price">Цена по запросу</span><button class="btn" data-order="${i.id}">Заказать</button></div>
+</article>`).join('');
+grid.addEventListener('click',e=>{
+ const s=e.target.closest('[data-s]');
+ if(s){s.parentNode.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===s));return}
+ const o=e.target.closest('[data-order]');
+ if(o){const it=ITEMS.find(x=>x.id===o.dataset.order),size=o.closest('.item').querySelector('[aria-pressed=true]').dataset.s;openSheet(it,size)}
+});
+document.querySelector('.filters').addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ grid.querySelectorAll('.item').forEach(el=>el.classList.toggle('off',b.dataset.f!=='all'&&el.dataset.cat!==b.dataset.f));
+});
+const sheet=document.getElementById('sheet'),msgEl=document.getElementById('sh-msg');let msg='';
+function openSheet(it,size){
+ msg=`Здравствуйте! Хочу заказать:\n${it.t}, размер ${size}.\nПодскажите цену и наличие?`;
+ msgEl.textContent=msg;document.getElementById('sh-t').textContent=it.t;
+ document.getElementById('sh-wa').href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+ sheet.classList.add('on');document.getElementById('sh-wa').focus();
+}
+const close=()=>sheet.classList.remove('on');
+document.getElementById('sh-x').onclick=close;
+sheet.addEventListener('click',e=>{if(e.target===sheet)close()});
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+const toast=t=>{const el=document.getElementById('toast');el.textContent=t;el.classList.add('on');setTimeout(()=>el.classList.remove('on'),2600)};
+document.getElementById('sh-ig').onclick=async()=>{
+ try{await navigator.clipboard.writeText(msg);toast('Текст скопирован, вставьте его в директ')}catch(e){}
+ window.open(`https://ig.me/m/${IG}`,'_blank','noopener');close();
+};
+// header hide on scroll
+let y=scrollY;const hdr=document.getElementById('hdr');
+addEventListener('scroll',()=>{const n=scrollY;hdr.classList.toggle('hide',n>y&&n>200);y=n},{passive:true});
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body></html>
