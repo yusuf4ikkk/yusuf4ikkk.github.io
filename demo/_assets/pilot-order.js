@@ -39,7 +39,7 @@ function render(){const ct=sh.querySelector('.ct');const m=C.modes.find(x=>x.v==
   const d=ds[day],t=ct.querySelector('[data-r=time]').value,g=ct.querySelector('[data-r=g]'),nm=ct.querySelector('[data-r=nm]').value.trim(),com=ct.querySelector('[data-r=com]').value.trim();
   U.wa(C.wa,[mode==='book'?`Здравствуйте! Хочу забронировать стол в «${C.name}».`:`Здравствуйте! Хочу сделать заказ в «${C.name}».`,'',
    cart.length?cart.map(c=>`• ${c.n} × ${c.q} — ${U.fmt(c.p*c.q)}`).join('\n')+`\nИтого: ${U.fmt(sum())}\n`:null,
-   `Способ: ${m.t}`,`Когда: ${d.label} (${d.sub})${t?', '+U.hh(+t):''}`,g?`Гостей: ${g.value}`:null,a?`Адрес: ${a.value.trim()}`:null,nm?`Имя: ${nm}`:null,com?`Комментарий: ${com}`:null])};
+   `Способ: ${m.t}`,C.extra||null,`Когда: ${d.label} (${d.sub})${t?', '+U.hh(+t):''}`,g?`Гостей: ${g.value}`:null,a?`Адрес: ${a.value.trim()}`:null,nm?`Имя: ${nm}`:null,com?`Комментарий: ${com}`:null])};
 }
 sh.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||sh.dataset.t!=='cart')return;
  if(b.dataset.d){const c=cart[+b.dataset.i];c.q+=+b.dataset.d;if(c.q<=0)cart.splice(+b.dataset.i,1);sync();render();return}
