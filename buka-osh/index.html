@@ -130,6 +130,21 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 .toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--cu);color:#120E0B;padding:12px 18px;font-weight:700;font-size:14px;opacity:0;transition:.3s;pointer-events:none;z-index:60}.toast.on{opacity:1}
+
+@media(max-width:860px){header .w{height:62px}.logo{font-size:24px}header .btn{height:40px;padding:0 14px;font-size:12px}
+ .hero{padding-top:30px}.hero h1{font-size:clamp(54px,17vw,84px)}.hero p{font-size:16.5px;margin:20px 0 24px}.hero .btn{flex:1}
+ .facts{grid-template-columns:1fr;margin-top:34px}.facts div,.facts div+div{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-left:0;border-bottom:1px solid var(--line)}
+ .facts b{font-size:22px}.frame{aspect-ratio:4/3;margin-top:6px}.frame figcaption{bottom:18px;font-size:16px;padding:10px 14px}
+ .cuts{padding:70px 0}.cuts .head{margin-bottom:24px}.cuts h2,.kitchen h2,.book h2{font-size:clamp(42px,12vw,60px)}
+ .bull{padding:34px 12px 14px}.bull text{font-size:17px}.bull .hint{left:12px;top:12px}
+ .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:14px -12px 0;padding:0 12px}.tabs button{flex:none;padding:11px 14px}
+ .card{padding:22px 18px}.slice{width:76px;height:76px}.card .pr b{font-size:32px}
+ .kitchen,.book{padding:70px 0}.rail{grid-auto-columns:82%;margin:0 calc(-1 * clamp(18px,4vw,40px));padding:0 clamp(18px,4vw,40px) 16px}
+ .dish h3{font-size:24px}.add{width:40px;height:40px}
+ .zone{padding:16px 14px}.zone b{font-size:19px}#days{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1 * clamp(18px,4vw,40px));padding:0 clamp(18px,4vw,40px) 4px}#days .chip{flex:none}
+ .tick{padding:22px 18px}.where .l{padding:46px 0 36px}.where iframe{min-height:280px}}
+
+@media(max-width:860px){.hero .btn{flex:1 1 100%;white-space:nowrap}}
 </style></head><body>
 <header><div class="w"><a class="logo" href="#top">BUKA<small>STEAK HOUSE · ОШ</small></a>
 <nav><a href="#cuts">Стейки</a><a href="#kitchen">Кухня</a><a href="#book">Бронь</a><a href="#where">Адрес</a></nav>
@@ -150,7 +165,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  <div class="head"><div><span class="k">01 — отруб</span><h2 style="margin-top:16px">Выберите<br><span class="cu">свой кусок</span></h2></div><p>Нажмите на часть туши — покажем стейк, вес и цену. Ползунком выберите прожарку.</p></div>
  <div class="board">
   <div class="bull rv"><span class="hint">НАЖМИТЕ НА ОТРУБ</span>
-   <svg viewBox="0 0 600 300" aria-label="Схема отрубов">
+   <svg viewBox="20 55 540 240" aria-label="Схема отрубов">
     <path class="part" d="M505 112 C540 120 548 160 540 200 L548 210 L534 214 C540 170 534 132 503 124Z"/>
     <polygon class="part" points="30,128 98,98 124,150 86,180 44,168"/>
     <polygon class="part" points="96,100 84,66 110,94"/>

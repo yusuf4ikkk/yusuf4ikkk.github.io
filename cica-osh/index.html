@@ -103,6 +103,21 @@ footer{padding:30px 0 110px;color:var(--mute);font-size:14px}footer .w{display:f
 @media(max-width:860px){.mb{display:flex}}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.pass .f,.pass .b{transition:none}}
+
+@media(max-width:900px){.ghost{display:none}.hero{padding:26px 0 56px}.hero .w{gap:26px}.say{font-size:clamp(64px,19vw,96px)}
+ .hero h1{font-size:34px;margin:14px 0 12px}.hero p{font-size:16.5px}.hero .cta .btn{flex:1;justify-content:center}.when{gap:18px;flex-wrap:wrap}
+ .sh{margin-bottom:26px}.sh h2{font-size:36px}
+ .pp{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:74%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * clamp(18px,4vw,40px));padding:6px clamp(18px,4vw,40px) 18px;scrollbar-width:none}
+ .pp::-webkit-scrollbar{display:none}.pass{scroll-snap-align:center}
+ .pass .f,.pass .b{padding:22px}.pass .f .g{font-size:72px}.pass .f b{font-size:24px}.pass .b ul{font-size:14.5px;gap:8px;margin:14px 0}.pass .b h3{font-size:22px}.pass .f .em{width:56px;height:56px;font-size:13px}
+ .lv{border-radius:26px;padding:26px 20px}.lv h2{font-size:34px}.qq{padding:14px;font-size:15px}.meter .big{font-size:110px}.meter .btn{width:100%;justify-content:center}
+ .day{padding:18px;border-radius:22px}#dsel{flex-wrap:nowrap!important;overflow-x:auto;margin:0 -18px;padding:0 18px 4px;scrollbar-width:none}#dsel .slot{flex:none}
+ .slot{height:52px}.form .btn{width:100%;justify-content:center}
+ .card .l{padding:24px 20px}.card h2{font-size:34px}.card iframe{min-height:280px}
+ .mb .btn{height:52px}}
+.pp-hint{display:none}@media(max-width:900px){.pp-hint{display:block;font-size:13px;color:var(--mute);margin-top:-6px}}
+
+@media(max-width:900px){.hero .cta .btn{flex:1 1 100%;white-space:nowrap}}
 </style></head><body>
 <header><div class="w"><a class="logo" href="#top"><i><b style="background:var(--EN)"></b><b style="background:var(--ZH)"></b><b style="background:var(--KO)"></b><b style="background:var(--DE)"></b></i>CICA</a>
 <nav><a href="#langs">Языки</a><a href="#level">Мой уровень</a><a href="#day">Расписание</a><a href="#addr">Адрес</a></nav><a class="btn r" href="#day">Пробный урок</a></div></header>
@@ -120,6 +135,7 @@ footer{padding:30px 0 110px;color:var(--mute);font-size:14px}footer .w{display:f
 <section class="sec" id="langs"><div class="w">
  <div class="sh"><h2>Выберите свой паспорт</h2><p>Нажмите на обложку — увидите, с чего начнём и к какому экзамену можно подготовиться.</p></div>
  <div class="pp" id="pp"></div>
+ <p class="pp-hint">Листайте вбок →</p>
 </div></section>
 
 <section class="sec" id="level" style="padding-top:0"><div class="w"><div class="lv rv">
