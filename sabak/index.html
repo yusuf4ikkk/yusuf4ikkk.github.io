@@ -77,7 +77,7 @@ note:['Сыноо версиясы. Тексттерди мугалим текш
 try{const o=JSON.parse(localStorage.getItem('bolchok1'));if(o&&o.log)S=o}catch{}
 for(const k in S.log)if(/^[0-3]-\d$/.test(k)){S.log['m5.0.'+k]=S.log[k];delete S.log[k]}      // ответы из первой версии, где были только дроби
 S.g=GR.includes(S.g)?S.g:5;S.s=SUBJ[S.s]?S.s:'m';
-const save=()=>{if(location.search!=='?demo'&&!window.SABAK_DEMO)try{localStorage.setItem('bolchok1',JSON.stringify(S))}catch{}};
+const save=()=>{if(!/[?&]demo\b/.test(location.search)&&!window.SABAK_DEMO)try{localStorage.setItem('bolchok1',JSON.stringify(S))}catch{}};
 const box=$('lesson');let view=null;                                                           // null: главная, {b,t,p,at}: книга, тема, часть, экран
 const key=(b,t,p,j)=>`${b}.${t}.${p}-${j}`;
 const tally=(b,t,ps)=>{let ok=0,all=0;BOOK[b][t].parts.forEach((p,pi)=>{if(ps==null||ps===pi)p.g.forEach((_,j)=>{const r=S.log[key(b,t,pi,j)];if(r){ok+=r[0];all+=r[1]}})});return all?L(`Туура: ${ok}/${all}`,`Верно: ${ok} из ${all}`):L('Баштоо','Начать')};
@@ -101,7 +101,7 @@ function home(){
   $('wa').href='https://wa.me/?text='+encodeURIComponent(words());
 }
 /* ---------- ученик из группы: код от учителя, домашнее задание, отправка результатов ---------- */
-const DEMO=location.search==='?demo'||!!window.SABAK_DEMO,API=DEMO?'demo':window.SABAK_API;
+const DEMO=/[?&]demo\b/.test(location.search)||!!window.SABAK_DEMO,API=DEMO?'demo':window.SABAK_API;
 if(DEMO)S={lang:S.lang,g:7,s:'m',log:{},mem:{'m7.0.0':{at:Date.now()-3*864e5,n:0}}};                                      // пример не трогает настоящие результаты
 let asked='';                                                                // код из ссылки учителя
 function sample(path,{code,name,pin,id,on}){                                           // вход без сервера: два придуманных класса

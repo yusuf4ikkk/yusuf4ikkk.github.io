@@ -1,6 +1,6 @@
 /* Кабинет учителя. С сервером работает по-настоящему, без него показывает пример с придуманными учениками */
 {
-const DEMO=location.search==='?demo',API=DEMO?null:window.SABAK_API,app=$('app'),SUBJ={m:['Математика','Математика'],k:['Кыргыз тили','Кыргызский язык'],r:['Орус тили','Русский язык']};
+const DEMO=/[?&]demo\b/.test(location.search),API=DEMO?null:window.SABAK_API,app=$('app'),SUBJ={m:['Математика','Математика'],k:['Кыргыз тили','Кыргызский язык'],r:['Орус тили','Русский язык']};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
 let D=null,gid=null,open=new Set();
 try{S.lang=JSON.parse(localStorage.getItem('bolchok1')).lang}catch{}
