@@ -17,7 +17,16 @@ const rows=s=>s.trim().split('\n').map(x=>x.trim().split('|'));
 function cls(k,q,cats,hints,items,n=3){
   const next=deck(rows(items));
   return{k,f(){const[t,i]=next(),own=+i;const show=cats.length>n?[own,...mix(cats.map((_,x)=>x).filter(x=>x!==own)).slice(0,n-1)].sort():cats.map((_,x)=>x);
-    return{q:L(...q),say:t,keep:1,o:show.map(x=>x===own?[L(...cats[x])]:[L(...cats[x]),L(...hints[own])])}}};
+    return{q:L(...q),say:t,keep:1,sign:{ans:L(...cats[own]),yes:L(...hints[own]),no:mix(show.filter(x=>x!==own)).slice(0,2).map(x=>L(...hints[x]))},o:show.map(x=>x===own?[L(...cats[x])]:[L(...cats[x]),L(...hints[own])])}}};
+}
+/* второй раз то же умение спрашиваем труднее, чтобы нельзя было угадать или списать букву:
+   у слов уже дан ответ и надо назвать признак, у чисел вариантов нет и ответ вписывают сам */
+const num=s=>{s=String(s).replace(/&nbsp;|\s/g,'').replace(/[−–]/g,'-').replace(',','.');return/^-?\d+(\.\d+)?$/.test(s)?+s:null};
+function harder(q){
+  if(q.sign){const{ans,yes,no}=q.sign,o=[...new Set(no)].filter(x=>x!==yes);if(!o.length)return q;
+    return{q:L(`Туура жооп: <b>${ans}</b>. Муну кантип билсе болот?`,`Верный ответ: <b>${ans}</b>. Как это узнать?`),say:q.say,long:1,o:[[yes],...o.map(x=>[x,L('Бул башка жооптун белгиси. Мисалды дагы бир жолу окуп көр.','Это признак другого ответа. Перечитай пример ещё раз.')])]}}
+  if(q.o&&q.o.every(o=>num(o[0])!==null))return{...q,type:num(q.o.find(o=>!o[1])[0])};
+  return q;
 }
 /* выбрать слово вместо пропуска: «предложение|верно|неверно|неверно|номер подсказки» */
 function gap(k,q,hints,items){
