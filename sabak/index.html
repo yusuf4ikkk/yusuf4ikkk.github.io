@@ -92,7 +92,7 @@ function report(){
 function home(){
   view=null;$('hero').hidden=false;$('start').hidden=false;box.hidden=true;$('home').hidden=true;$('cls').hidden=false;document.body.dataset.s=S.s;
   $('grade').innerHTML=GR.map(g=>`<button type="button" data-g="${g}" aria-pressed="${g===S.g}">${L(g+'-класс',g+' класс')}</button>`).join('');
-  $('books').innerHTML=Object.keys(SUBJ).map(k=>`<button type="button" data-b="${k}" aria-pressed="${k===S.s}"><img src="book-${k}.webp" width="420" height="480" alt=""><span>${L(...SUBJ[k])}</span></button>`).join('');
+  $('books').innerHTML=Object.keys(SUBJ).map(k=>`<button type="button" data-b="${k}" aria-pressed="${k===S.s}"><img src="book-${k}.webp" width="428" height="518" alt=""><span>${L(...SUBJ[k])}</span></button>`).join('');
   $('topics').textContent=L(`${SUBJ[S.s][0]}, ${S.g}-класс`,`${SUBJ[S.s][1]}, ${S.g} класс`);
   const b=S.s+S.g;me();$('list').innerHTML=BOOK[b].map((t,i)=>card(`data-n="${i}"`,t.hero?nan(8,fill(8,3)):t.glyph,L(...t.n),tally(b,i))).join('');
   const{good,weak}=report(),any=good.length+weak.length,ul=(h,a)=>a.length?`<p style="margin-top:12px"><b>${h}</b></p><ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`:'';
