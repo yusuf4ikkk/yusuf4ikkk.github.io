@@ -47,11 +47,11 @@ button,.btn{font:600 17px/1.25 Onest,system-ui,sans-serif;color:inherit;min-heig
 <style>
 main{padding-block:36px 72px}.list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:16px}.list button{width:100%;height:100%;justify-content:flex-start;gap:14px;padding:0;overflow:hidden;text-align:start;font:700 18px/1.2 Shan,Onest,cursive;background:var(--paper);border-color:var(--ink);box-shadow:0 5px 0 var(--ink)}.list .cloth{flex:none;width:108px;align-self:stretch;min-height:116px;display:grid;place-items:center;padding:8px 6px 20px;font-size:23px;white-space:nowrap}.list .cloth.tiny{font-size:17px}.list .cloth .nan{width:92px}.list span{display:block;flex:1;padding:14px 14px 14px 0;overflow-wrap:break-word}.list small{display:block;font:400 15px/1.3 Onest,sans-serif;color:var(--soft);margin-top:6px}
 @media(min-width:800px){.list{grid-template-columns:repeat(3,minmax(0,1fr))}.list button{flex-direction:column;gap:0;font-size:20px}.list .cloth{width:100%;min-height:170px;font-size:38px}.list .cloth.tiny{font-size:30px}.list .cloth .nan{width:138px}.list span{padding:16px;width:100%}.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.parent{margin-top:48px;background:var(--paper);border:2px solid var(--ink);border-radius:20px;padding:22px}.parent h2{font-size:26px}.parent ul{margin:12px 0;padding-inline-start:20px}.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.note{font-size:15px;color:var(--soft);margin-top:24px}
+.me{background:var(--paper);border:2px solid var(--ink);border-radius:20px;padding:20px;margin-bottom:36px}.me h2{font-size:24px}.me form{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.me input{flex:1 1 170px;font:600 20px/1.3 Onest,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:var(--paper);border:2px solid var(--soft);border-radius:14px;padding:11px 14px;min-height:50px}.me ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}.me li button{width:100%;justify-content:space-between;gap:12px;text-align:start}.me .err{color:var(--red);font-weight:600}.parent{margin-top:48px;background:var(--paper);border:2px solid var(--ink);border-radius:20px;padding:22px}.parent h2{font-size:26px}.parent ul{margin:12px 0;padding-inline-start:20px}.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.note{font-size:15px;color:var(--soft);margin-top:24px}
 </style>
-<main class="w"><section id="start"><h2 id="topics"></h2><ul class="list" id="list"></ul>
+<main class="w"><section id="start"><div id="me"></div><h2 id="topics"></h2><ul class="list" id="list"></ul>
   <div class="parent"><h2 data-t="parent">Ата-энеге</h2><div id="report"></div><div class="row" id="share" hidden><button id="copy" type="button" data-t="copy">Көчүрүү</button><a class="btn" id="wa" target="_blank" rel="noopener">WhatsApp</a><button id="reset" type="button" data-t="reset">Баарын тазалоо</button></div></div>
-  <p class="note" data-t="note"></p></section>
+  <p class="note" data-t="note"></p><p class="note"><a href="mugalim.html" style="color:inherit" data-t="pro"></a></p></section>
 
 <style>
 .sheet{max-width:720px;margin:auto}.demo{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:22px 0;padding:20px 16px 34px;border-radius:22px}.demo figure{margin:0;flex:1 1 110px;max-width:240px;text-align:center;font-size:28px;font-weight:600}.demo figcaption{margin-top:10px;white-space:nowrap}.rule{display:grid;gap:12px;margin-top:16px;font-size:18px}
@@ -65,13 +65,14 @@ main{padding-block:36px 72px}.list{list-style:none;margin:20px 0 0;padding:0;dis
 </style>
 <section id="lesson" hidden aria-live="polite"></section></main>
 
-<script src="core.js"></script><script src="math1.js"></script><script src="math2.js"></script><script src="russian.js"></script><script src="kyrgyz.js"></script>
+<script src="config.js"></script><script src="core.js"></script><script src="math1.js"></script><script src="math2.js"></script><script src="math3.js"></script><script src="russian.js"></script><script src="kyrgyz.js"></script>
 <script>
 {
 const SUBJ={m:['Математика','Математика'],k:['Кыргыз тили','Кыргызский язык'],r:['Орус тили','Русский язык']},GR=[5,7,9];
 const T={ // постоянные надписи
 back:['Артка','Назад'],cls:['5, 7 жана 9-класс','5, 7 и 9 класс'],title:['Сабакты кайтала','Повтори урок'],lead:['Классты жана китепти танда. Ар бир темада кыска түшүндүрмө жана 6 тапшырма бар.','Выбери класс и книгу. В каждой теме короткое объяснение и 6 заданий.'],
 parent:['Ата-энеге','Родителям'],copy:['Көчүрүү','Скопировать'],reset:['Баарын тазалоо','Стереть результаты'],
+pro:['Мугалимдерге жана окуу борборлоруна','Учителям и учебным центрам'],
 note:['Сыноо версиясы. Тексттерди мугалим текшере элек. Жыйынтык ушул телефондо гана сакталат.','Пробная версия. Тексты ещё не проверил учитель. Результаты хранятся только на этом телефоне.']};
 try{const o=JSON.parse(localStorage.getItem('bolchok1'));if(o&&o.log)S=o}catch{}
 for(const k in S.log)if(/^[0-3]-\d$/.test(k)){S.log['m5.0.'+k]=S.log[k];delete S.log[k]}      // ответы из первой версии, где были только дроби
@@ -93,12 +94,38 @@ function home(){
   $('grade').innerHTML=GR.map(g=>`<button type="button" data-g="${g}" aria-pressed="${g===S.g}">${L(g+'-класс',g+' класс')}</button>`).join('');
   $('books').innerHTML=Object.keys(SUBJ).map(k=>`<button type="button" data-b="${k}" aria-pressed="${k===S.s}"><img src="book-${k}.webp" width="420" height="480" alt=""><span>${L(...SUBJ[k])}</span></button>`).join('');
   $('topics').textContent=L(`${SUBJ[S.s][0]}, ${S.g}-класс`,`${SUBJ[S.s][1]}, ${S.g} класс`);
-  const b=S.s+S.g;$('list').innerHTML=BOOK[b].map((t,i)=>card(`data-n="${i}"`,t.hero?nan(8,fill(8,3)):t.glyph,L(...t.n),tally(b,i))).join('');
+  const b=S.s+S.g;me();$('list').innerHTML=BOOK[b].map((t,i)=>card(`data-n="${i}"`,t.hero?nan(8,fill(8,3)):t.glyph,L(...t.n),tally(b,i))).join('');
   const{good,weak}=report(),any=good.length+weak.length,ul=(h,a)=>a.length?`<p style="margin-top:12px"><b>${h}</b></p><ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`:'';
   $('share').hidden=!any;
   $('report').innerHTML=any?ul(L('Кайталоо керек:','Стоит повторить:'),weak)+ul(L('Жакшы чыгып жатат:','Получается хорошо:'),good):`<p style="margin-top:12px">${L('Бала биринчи теманы бүткөндө, бул жерден эмнени билерин жана эмнени кайталоо керегин көрөсүз.','Когда ребёнок пройдёт первую тему, здесь будет видно, что он умеет и что стоит повторить.')}</p>`;
   $('wa').href='https://wa.me/?text='+encodeURIComponent(words());
 }
+/* ---------- ученик из группы: код от учителя, домашнее задание, отправка результатов ---------- */
+const API=window.SABAK_API;
+async function post(path,body){const r=await fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:S.me.code,...body})}),j=await r.json().catch(()=>({}));if(!r.ok){const e=Error(j.error||'');e.status=r.status;throw e}return j}
+let sending=false;
+const uid4=()=>[...crypto.getRandomValues(new Uint8Array(16))].map((x,i)=>(i===6?x&15|64:i===8?x&63|128:x).toString(16).padStart(2,'0')).join('').replace(/^(.{8})(.{4})(.{4})(.{4})/,'$1-$2-$3-$4-');
+async function sync(){                                                       // всё, что решено без интернета, ждёт в S.queue
+  if(!API||!S.me||sending)return;sending=true;const batch=(S.queue||[]).slice(0,100);
+  try{const info=batch.length?await post('results',{items:batch}):await post('me',{});S.queue=(S.queue||[]).filter(x=>!batch.includes(x));S.me={code:S.me.code,...info};save();if(!view)me()}
+  catch(e){if(e.status===404){S.me=null;save();if(!view)me()}}finally{sending=false}
+}
+async function join(code){
+  const was=S.me;S.me={code:code.toUpperCase().replace(/[^A-Z0-9]/g,'')};
+  try{Object.assign(S.me,await post('me',{}));if(!was||was.code!==S.me.code)S.queue=[];if([5,7,9].includes(S.me.grade))S.g=S.me.grade;save();home();return''}
+  catch(e){S.me=was;return e.status?e.message:L('Интернет жок. Кийинчерээк аракет кыл.','Нет интернета. Попробуй позже.')}
+}
+const txt=(tag,s,cls)=>{const e=document.createElement(tag);e.textContent=s;if(cls)e.className=cls;return e};  // имена с сервера только текстом
+function me(){
+  const b=$('me');b.textContent='';if(!API)return;
+  document.querySelector('[data-t=note]').textContent=S.me?L('Сыноо версиясы. Тексттерди мугалим текшере элек. Жыйынтыкты мугалимиң көрөт.','Пробная версия. Тексты ещё не проверил учитель. Результаты видит твой учитель.'):L(...T.note);b.append(txt('div','','me'));const m=b.firstChild;
+  if(!S.me){m.innerHTML=`<h2>${L('Мугалимдин коду барбы?','Есть код от учителя?')}</h2><form id="cf"><input id="code" maxlength="12" autocomplete="off" aria-label="${L('Код','Код')}" required><button class="main">${L('Кирүү','Войти')}</button></form><p class="err" role="alert"></p>`;$('cf').onsubmit=async e=>{e.preventDefault();const t=await join($('code').value);if(t)m.querySelector('.err').textContent=t};return}
+  m.append(txt('h2',L('Салам, ','Привет, ')+(S.me.name||'')+'!'),txt('p',[S.me.center,S.me.group].filter(Boolean).join(', ')));
+  const hw=(S.me.homework||[]).filter(h=>{const[k,t,p]=h.part.split('.');return BOOK[k]?.[t]?.parts[p]});
+  if(hw.length){const ul=document.createElement('ul');hw.forEach(h=>{const[k,t,p]=h.part.split('.'),li=document.createElement('li'),x=document.createElement('button');x.type='button';x.append(txt('span',nameOf(k,+t,+p)),txt('small',h.done?L('Бүттү','Сделано'):L(`${h.due.slice(8)}.${h.due.slice(5,7)} чейин`,`до ${h.due.slice(8)}.${h.due.slice(5,7)}`)));x.onclick=()=>learn(k,+t,+p);li.append(x);ul.append(li)});m.append(txt('p',L('Үй тапшырма:','Домашнее задание:')),ul)}
+  const out=txt('button',L('Чыгуу','Выйти'));out.type='button';out.style.cssText='margin-top:14px;min-height:44px;font-size:15px;padding:8px 14px';out.onclick=()=>{if((S.queue||[]).length&&!out.dataset.sure){out.dataset.sure=1;out.textContent=L('Жөнөтүлбөгөн жыйынтык бар. Дагы бас','Есть неотправленные результаты. Нажми ещё раз');return}S.me=null;S.queue=[];save();me()};m.append(out);
+}
+addEventListener('online',sync);
 const words=()=>{const{good,weak}=report();return[L('Сабакты кайтала','Повтори урок'),weak.length&&L('Кайталоо керек:\n','Стоит повторить:\n')+weak.join('\n'),good.length&&L('Жакшы чыгып жатат:\n','Получается хорошо:\n')+good.join('\n')].filter(Boolean).join('\n\n')};
 $('copy').onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(words())}catch{ok=false}$('copy').textContent=ok?L('Көчүрүлдү','Скопировано'):L('Көчүрүлгөн жок','Не получилось');setTimeout(()=>$('copy').textContent=L(...T.copy),1800)};
 $('reset').onclick=()=>{if($('reset').dataset.sure){S.log={};save();delete $('reset').dataset.sure;$('reset').textContent=L(...T.reset);home()}else{$('reset').dataset.sure=1;$('reset').textContent=L('Чын элеби? Дагы бас','Точно? Нажмите ещё раз')}};
@@ -150,7 +177,7 @@ function run(b,t,p){
     else box.querySelector('.opts').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const o=q.o[b.dataset.x];b.disabled=true;if(o[1]){missed=true;b.classList.add('bad');fb(false,o[1])}else{b.classList.add('right');box.querySelectorAll('.opts button').forEach(x=>x.disabled=true);right()}};
   }
   function finish(){
-    enter({b,t,p,at:'end'},'sheet');for(const j in score)S.log[key(b,t,p,j)]=score[j];save();
+    enter({b,t,p,at:'end'},'sheet');for(const j in score)S.log[key(b,t,p,j)]=score[j];if(API&&S.me)(S.queue=S.queue||[]).push({id:uid4(),part:`${b}.${t}.${p}`,score,at:new Date().toISOString()});save();sync();
     const ok=Object.values(score).reduce((s,x)=>s+x[0],0),weak=Object.keys(score).filter(j=>score[j][0]<score[j][1]).map(j=>L(...g[j].k)),after=p+1<BOOK[b][t].parts.length?[b,t,p+1]:t+1<BOOK[b].length?[b,t+1,0]:null;
     box.innerHTML=`<h2>${L('Тема бүттү','Тема пройдена')}</h2><p class="q" style="margin-top:14px">${L(`Биринчи жолудан туура: ${ok}/${plan.length}`,`С первого раза верно: ${ok} из ${plan.length}`)}</p><div class="rule">${weak.length?`<p>${L('Дагы машыгуу керек:','Стоит ещё потренировать:')}</p><ul>${weak.map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>${L('Баары биринчи жолудан чыкты.','Всё получилось с первого раза.')}</p>`}${after?`<p>${L('Кийинки тема:','Следующая тема:')} <b>${nameOf(...after)}</b></p>`:''}</div><div class="row">${after?`<button class="main" type="button" id="nt">${L('Кийинки тема','Дальше')}</button>`:''}<button type="button" id="ag">${L('Дагы бир жолу','Ещё раз')}</button></div>`;
     if(after)$('nt').onclick=()=>learn(...after);$('ag').onclick=()=>run(b,t,p);
@@ -164,6 +191,8 @@ function lang(l){
 }
 $('ky').onclick=()=>lang('ky');$('ru').onclick=()=>lang('ru');
 lang(S.lang);
+const invited=(location.hash.match(/^#k-([A-Za-z0-9]{4,12})$/)||[])[1];
+if(API&&invited){history.replaceState(null,'',location.pathname);join(invited).then(t=>{const e=document.querySelector('.me .err');if(t&&e)e.textContent=t})}else sync();
 }
 </script>
 <script>if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script></body></html>
