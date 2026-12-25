@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ky"><head><meta charset="utf-8">
+<title>Сабакты кайтала, 5, 7, 9-класс</title>
+<meta name="description" content="Математика, кыргызский и русский язык для 5, 7 и 9 класса: короткие объяснения, задания и разбор ошибок. Кыргызча жана орусча.">
+<link rel="canonical" href="https://yusuf4ikkk.github.io/sabak/">
+<meta property="og:type" content="website"><meta property="og:title" content="Сабакты кайтала · Повтори урок"><meta property="og:description" content="Математика, кыргызский и русский язык для 5, 7 и 9 класса: короткие объяснения, задания и разбор ошибок. Кыргызча жана орусча.">
+<meta property="og:url" content="https://yusuf4ikkk.github.io/sabak/"><meta property="og:image" content="https://yusuf4ikkk.github.io/sabak/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#08727a">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Onest;src:url(onest-cyrillic-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0460-052F}
+@font-face{font-family:Onest;src:url(onest-cyrillic.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+2116}
+@font-face{font-family:Onest;src:url(onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2190-2193,U+2212}
+@font-face{font-family:Shan;src:url(shantell-cyrillic-ext.woff2) format("woff2");font-weight:300 800;font-display:swap;unicode-range:U+0460-052F}
+@font-face{font-family:Shan;src:url(shantell-cyrillic.woff2) format("woff2");font-weight:300 800;font-display:swap;unicode-range:U+0301,U+0400-045F}
+@font-face{font-family:Shan;src:url(shantell-latin.woff2) format("woff2");font-weight:300 800;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2212}
+/* Скатерть цвета предмета, книги, нан на тарелке, ниже тетрадь в клетку, ошибки красной ручкой */
+:root{color-scheme:light dark;--paper:light-dark(#fff,#10202b);--cell:light-dark(#e6eef5,#162a36);--ink:light-dark(#14275c,#e6eefb);--soft:light-dark(#4b5a80,#a9b8d2);--cloth:light-dark(#08727a,#07474d);--on:#fff;--bread:#eeb04a;--crust:#a65f1c;--red:light-dark(#cc1f2d,#ff8a8f);--good:light-dark(#08727a,#63d3d6)}
+[data-s=k]{--cloth:light-dark(#a8262d,#6d1a20)}[data-s=r]{--cloth:light-dark(#3b479f,#29316e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--paper) linear-gradient(var(--cell) 1px,transparent 1px) 0 0/22px 22px;background-image:linear-gradient(var(--cell) 1px,transparent 1px),linear-gradient(90deg,var(--cell) 1px,transparent 1px);color:var(--ink);font:400 17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Shan,Onest,cursive;font-weight:800;line-height:1.1;margin:0;text-wrap:balance}h1{font-size:clamp(44px,9vw,68px)}h2{font-size:clamp(28px,6vw,40px)}p{margin:0;max-width:62ch}
+button,.btn{font:600 17px/1.25 Onest,system-ui,sans-serif;color:inherit;min-height:50px;padding:11px 22px;border:2px solid currentColor;border-radius:16px;background:none;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.main{background:#f6b042;border:0;color:#14275c;box-shadow:0 5px 0 #b8670f;font-size:18px;padding-inline:28px}.main:active,.opts button:active:enabled{translate:0 4px;box-shadow:none}button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--bread);outline-offset:3px}
+.w{max-width:1040px;margin:auto;padding-inline:max(5vw,18px)}
+.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.12;font-weight:600;margin-inline:.12em}.fr b{font-weight:inherit;padding-inline:.18em}.fr b+b{border-top:.09em solid}
+.nan{display:block;width:100%;height:auto;overflow:visible}.nan .cut{fill:none;stroke:#1f4f8f;stroke-width:1.2;stroke-dasharray:3 4;opacity:.6}.nan .off{display:none}.nan .sh{fill:#101c46;opacity:.3}.nan .edge{fill:none;stroke:#ffe9bd;stroke-width:2.200;stroke-linejoin:round}.nan .tint{fill:#b3301a;opacity:.42}.nan .hit{fill:transparent;cursor:pointer;outline:0;-webkit-tap-highlight-color:transparent}.nan .hit:focus-visible{outline:0;stroke:#f6b042;stroke-width:5}
+.cloth{background:radial-gradient(circle at 50% 100%,transparent 9px,rgb(255 255 255/.2) 9.500px 14px,transparent 14.500px) 50% 100%/34px 18px repeat-x,repeating-linear-gradient(0deg,rgb(255 255 255/.03) 0 2px,transparent 2px 4px),repeating-linear-gradient(90deg,rgb(0 0 0/.045) 0 2px,transparent 2px 4px),var(--cloth);color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body data-s="m">
+
+<style>
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:14px}.bar button{border:0;padding:8px 12px;min-height:44px}.bar [aria-pressed=true],.grade [aria-pressed=true]{background:#fff;color:#14275c}
+.hero{padding-bottom:40px}.grade{display:flex;gap:10px;margin-top:20px}.grade button{flex:1;max-width:170px;border-color:rgb(255 255 255/.75);font:700 21px/1.2 Shan,Onest,cursive;white-space:nowrap;padding-inline:8px}
+.books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:22px;max-width:640px}.books button{border:0;flex-direction:column;justify-content:flex-start;padding:10px 0 4px;gap:8px;font-size:16px;opacity:.82;border-radius:14px}.books img{width:100%;height:auto;display:block;transition:translate .25s}.books [aria-pressed=true]{opacity:1}.books [aria-pressed=true] img{translate:0 -8px}.books [aria-pressed=true] span{box-shadow:0 3px 0 #fff}
+@media(min-width:800px){.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:0 48px;align-items:center}.books{margin:0}}
+</style>
+<header class="cloth"><div class="w">
+  <div class="bar"><button id="home" type="button" hidden data-t="back">Артка</button><span id="cls" data-t="cls">5, 7 жана 9-класс</span><span role="group" aria-label="Тил / Язык" style="flex:none"><button id="ky" type="button" aria-pressed="true">КЫР</button><button id="ru" type="button" aria-pressed="false">РУС</button></span></div>
+  <div class="hero" id="hero"><div><h1 data-t="title">Сабакты кайтала</h1><p data-t="lead" style="margin-top:12px">Классты жана китепти танда. Ар бир темада кыска түшүндүрмө жана 6 тапшырма бар.</p>
+    <div class="grade" id="grade" role="group"></div></div>
+    <div class="books" id="books" role="group"></div></div>
+</div></header>
+
+<style>
+main{padding-block:36px 72px}.list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:16px}.list button{width:100%;height:100%;justify-content:flex-start;gap:14px;padding:0;overflow:hidden;text-align:start;font:700 18px/1.2 Shan,Onest,cursive;background:var(--paper);border-color:var(--ink);box-shadow:0 5px 0 var(--ink)}.list .cloth{flex:none;width:108px;align-self:stretch;min-height:116px;display:grid;place-items:center;padding:8px 6px 20px;font-size:23px;white-space:nowrap}.list .cloth.tiny{font-size:17px}.list .cloth .nan{width:92px}.list span{display:block;flex:1;padding:14px 14px 14px 0;overflow-wrap:break-word}.list small{display:block;font:400 15px/1.3 Onest,sans-serif;color:var(--soft);margin-top:6px}
+@media(min-width:800px){.list{grid-template-columns:repeat(3,minmax(0,1fr))}.list button{flex-direction:column;gap:0;font-size:20px}.list .cloth{width:100%;min-height:170px;font-size:38px}.list .cloth.tiny{font-size:30px}.list .cloth .nan{width:138px}.list span{padding:16px;width:100%}.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.parent{margin-top:48px;background:var(--paper);border:2px solid var(--ink);border-radius:20px;padding:22px}.parent h2{font-size:26px}.parent ul{margin:12px 0;padding-inline-start:20px}.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.note{font-size:15px;color:var(--soft);margin-top:24px}
+</style>
+<main class="w"><section id="start"><h2 id="topics"></h2><ul class="list" id="list"></ul>
+  <div class="parent"><h2 data-t="parent">Ата-энеге</h2><div id="report"></div><div class="row" id="share" hidden><button id="copy" type="button" data-t="copy">Көчүрүү</button><a class="btn" id="wa" target="_blank" rel="noopener">WhatsApp</a><button id="reset" type="button" data-t="reset">Баарын тазалоо</button></div></div>
+  <p class="note" data-t="note"></p></section>
+
+<style>
+.sheet{max-width:720px;margin:auto}.demo{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:22px 0;padding:20px 16px 34px;border-radius:22px}.demo figure{margin:0;flex:1 1 110px;max-width:240px;text-align:center;font-size:28px;font-weight:600}.demo figcaption{margin-top:10px;white-space:nowrap}.rule{display:grid;gap:12px;margin-top:16px;font-size:18px}
+.steps{display:flex;gap:6px;margin-bottom:22px;padding-block:4px}.steps i{flex:1;height:8px;border-radius:4px;background:light-dark(#cfdde9,#2b4757)}.steps .ok{background:var(--good)}.steps .no{background:var(--red)}.steps .now{background:var(--bread)}
+.q{font-size:22px;font-weight:600;line-height:1.5}.big{font-size:44px;font-weight:800;text-align:center;margin:20px 0;display:flex;justify-content:center;align-items:center;gap:16px}.big u{width:1.3em;height:1.3em;border:3px dashed;border-radius:8px}.pic{margin:18px 0;padding:18px 16px 32px;border-radius:22px}.pic .nan{max-width:290px;margin:auto}
+.opts,.row{padding-bottom:6px}.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}.opts.long{grid-template-columns:minmax(0,1fr)}.opts.pairs{grid-template-columns:repeat(2,minmax(0,1fr))}.opts button{font-size:26px;min-height:80px;padding:8px;background:var(--paper);border-color:var(--ink);box-shadow:0 5px 0 var(--ink)}.opts.long button{font-size:18px;min-height:54px}.opts .bad{border-color:var(--red);box-shadow:none;color:var(--red);text-decoration:line-through;opacity:.75}.opts .right{box-shadow:none;background:var(--good);border-color:var(--good);color:var(--paper);opacity:1}
+.fb{margin-top:20px;font-size:18px;min-height:3em}.mark{font:800 28px/1.2 Shan,cursive;display:block;margin-bottom:6px}.fb.no .mark{color:var(--red)}.fb.yes .mark{color:var(--good)}.pair{display:flex;gap:24px;max-width:320px;margin:14px 0}.pair .nan{flex:1}
+.say{background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:18px 20px;margin-top:16px;font-size:23px;line-height:1.45;font-weight:600;text-align:center;overflow-wrap:break-word}.say b{color:var(--red);font-weight:800}.say .gap{display:inline-block;width:3.2em;border-bottom:3px dashed;height:1em;text-decoration:none}.big.small{font-size:clamp(25px,7.2vw,38px)}.big>div{line-height:1.35}.big u{display:inline-block;vertical-align:middle;margin-inline:.35em}sup,sub{font-size:.62em;line-height:0;margin-inline-start:.06em}.sys{display:inline-block;text-align:start;font-size:32px;line-height:1.4;border-inline-start:5px solid;border-radius:14px 0 0 14px;padding-inline-start:16px}
+.ex{display:grid;gap:12px;justify-items:center;font-size:23px;font-weight:600;line-height:1.35;text-align:center;padding:24px 18px 38px}.ex b{color:#ffd68a}.opts.long button{line-height:1.35;padding:10px 14px}.play{display:grid;gap:18px 40px;padding:22px 18px 40px;border-radius:22px;margin-top:20px}.play .nan{max-width:380px;margin:auto}.live{display:flex;align-items:center;gap:20px;margin-top:14px}.live .fr{font:800 60px/1.12 Shan,Onest,cursive}.knife{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:16px}.knife button{width:54px;padding:0;font-size:28px;background:#fff;color:#07474d;border:0;box-shadow:0 5px 0 rgb(0 0 0/.28)}
+@media(min-width:720px){.play{grid-template-columns:1fr 1fr;align-items:center}}
+</style>
+<section id="lesson" hidden aria-live="polite"></section></main>
+
+<script src="core.js"></script><script src="math1.js"></script><script src="math2.js"></script><script src="russian.js"></script><script src="kyrgyz.js"></script>
+<script>
+{
+const SUBJ={m:['Математика','Математика'],k:['Кыргыз тили','Кыргызский язык'],r:['Орус тили','Русский язык']},GR=[5,7,9];
+const T={ // постоянные надписи
+back:['Артка','Назад'],cls:['5, 7 жана 9-класс','5, 7 и 9 класс'],title:['Сабакты кайтала','Повтори урок'],lead:['Классты жана китепти танда. Ар бир темада кыска түшүндүрмө жана 6 тапшырма бар.','Выбери класс и книгу. В каждой теме короткое объяснение и 6 заданий.'],
+parent:['Ата-энеге','Родителям'],copy:['Көчүрүү','Скопировать'],reset:['Баарын тазалоо','Стереть результаты'],
+note:['Сыноо версиясы. Тексттерди мугалим текшере элек. Жыйынтык ушул телефондо гана сакталат.','Пробная версия. Тексты ещё не проверил учитель. Результаты хранятся только на этом телефоне.']};
+try{const o=JSON.parse(localStorage.getItem('bolchok1'));if(o&&o.log)S=o}catch{}
+for(const k in S.log)if(/^[0-3]-\d$/.test(k)){S.log['m5.0.'+k]=S.log[k];delete S.log[k]}      // ответы из первой версии, где были только дроби
+S.g=GR.includes(S.g)?S.g:5;S.s=SUBJ[S.s]?S.s:'m';
+const save=()=>{try{localStorage.setItem('bolchok1',JSON.stringify(S))}catch{}};
+const box=$('lesson');let view=null;                                                           // null: главная, {b,t,p,at}: книга, тема, часть, экран
+const key=(b,t,p,j)=>`${b}.${t}.${p}-${j}`;
+const tally=(b,t,ps)=>{let ok=0,all=0;BOOK[b][t].parts.forEach((p,pi)=>{if(ps==null||ps===pi)p.g.forEach((_,j)=>{const r=S.log[key(b,t,pi,j)];if(r){ok+=r[0];all+=r[1]}})});return all?L(`Туура: ${ok}/${all}`,`Верно: ${ok} из ${all}`):L('Баштоо','Начать')};
+const card=(attr,pic,name,note)=>`<li><button type="button" ${attr}><div class="cloth${pic.replace(/<[^>]*>/g,'').length>7?' tiny':''}"><div>${pic}</div></div><span>${name}<small>${note}</small></span></button></li>`;
+
+/* ---------- главная ---------- */
+function report(){
+  const good=[],weak=[];
+  for(const b in BOOK)BOOK[b].forEach((t,ti)=>t.parts.forEach((p,pi)=>p.g.forEach((g,j)=>{const r=S.log[key(b,ti,pi,j)];if(r)(r[0]<r[1]?weak:good).push(`${L(...SUBJ[b[0]])}, ${b[1]}: ${L(...g.k)}`)})));
+  return{good,weak};
+}
+function home(){
+  view=null;$('hero').hidden=false;$('start').hidden=false;box.hidden=true;$('home').hidden=true;$('cls').hidden=false;document.body.dataset.s=S.s;
+  $('grade').innerHTML=GR.map(g=>`<button type="button" data-g="${g}" aria-pressed="${g===S.g}">${L(g+'-класс',g+' класс')}</button>`).join('');
+  $('books').innerHTML=Object.keys(SUBJ).map(k=>`<button type="button" data-b="${k}" aria-pressed="${k===S.s}"><img src="book-${k}.webp" width="420" height="480" alt=""><span>${L(...SUBJ[k])}</span></button>`).join('');
+  $('topics').textContent=L(`${SUBJ[S.s][0]}, ${S.g}-класс`,`${SUBJ[S.s][1]}, ${S.g} класс`);
+  const b=S.s+S.g;$('list').innerHTML=BOOK[b].map((t,i)=>card(`data-n="${i}"`,t.hero?nan(8,fill(8,3)):t.glyph,L(...t.n),tally(b,i))).join('');
+  const{good,weak}=report(),any=good.length+weak.length,ul=(h,a)=>a.length?`<p style="margin-top:12px"><b>${h}</b></p><ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`:'';
+  $('share').hidden=!any;
+  $('report').innerHTML=any?ul(L('Кайталоо керек:','Стоит повторить:'),weak)+ul(L('Жакшы чыгып жатат:','Получается хорошо:'),good):`<p style="margin-top:12px">${L('Бала биринчи теманы бүткөндө, бул жерден эмнени билерин жана эмнени кайталоо керегин көрөсүз.','Когда ребёнок пройдёт первую тему, здесь будет видно, что он умеет и что стоит повторить.')}</p>`;
+  $('wa').href='https://wa.me/?text='+encodeURIComponent(words());
+}
+const words=()=>{const{good,weak}=report();return[L('Сабакты кайтала','Повтори урок'),weak.length&&L('Кайталоо керек:\n','Стоит повторить:\n')+weak.join('\n'),good.length&&L('Жакшы чыгып жатат:\n','Получается хорошо:\n')+good.join('\n')].filter(Boolean).join('\n\n')};
+$('copy').onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(words())}catch{ok=false}$('copy').textContent=ok?L('Көчүрүлдү','Скопировано'):L('Көчүрүлгөн жок','Не получилось');setTimeout(()=>$('copy').textContent=L(...T.copy),1800)};
+$('reset').onclick=()=>{if($('reset').dataset.sure){S.log={};save();delete $('reset').dataset.sure;$('reset').textContent=L(...T.reset);home()}else{$('reset').dataset.sure=1;$('reset').textContent=L('Чын элеби? Дагы бас','Точно? Нажмите ещё раз')}};
+$('grade').onclick=e=>{const x=e.target.closest('[data-g]');if(x){S.g=+x.dataset.g;save();home()}};
+$('books').onclick=e=>{const x=e.target.closest('[data-b]');if(x){S.s=x.dataset.b;save();home()}};
+$('list').onclick=e=>{const x=e.target.closest('[data-n]');if(x)topic(S.s+S.g,+x.dataset.n)};
+$('home').onclick=()=>{const v=view;if(v&&v.at!=='topic'&&BOOK[v.b][v.t].parts.length>1)topic(v.b,v.t);else{home();scrollTo(0,0)}};
+function enter(v,name){view=v;document.body.dataset.s=v.b[0];box.className=name;$('hero').hidden=true;$('start').hidden=true;box.hidden=false;$('home').hidden=false;$('cls').hidden=true;scrollTo(0,0)}
+
+/* ---------- тема из нескольких частей ---------- */
+let hn=8,hon=fill(8,3);
+const PIC=[()=>nan(8,fill(8,3)),()=>nan(3,fill(3,1)),()=>nan(4,fill(4,2)),()=>nan(8,fill(8,2,3))];
+function bread(){
+  const upd=()=>{const k=hon.filter(Boolean).length;$('liveF').innerHTML=fr(k,hn);$('liveT').textContent=k===0?L('Табакта бир да бөлүк жок.','На тарелке нет ни одной части.'):k===hn?L('Табакта бүтүн нан.','На тарелке целый нан.'):L(`Бардыгы ${hn} бирдей бөлүк, табакта ${k}.`,`Всего равных частей: ${hn}, на тарелке: ${k}.`)};
+  live($('heroNan'),hn,hon,upd);upd();$('less').disabled=hn<=2;$('more').disabled=hn>=12;
+}
+const slice=d=>{const k=Math.min(hon.filter(Boolean).length,hn+d);hn+=d;hon=fill(hn,k);bread()};
+function topic(b,t){
+  const x=BOOK[b][t];if(x.parts.length===1)return learn(b,t,0);
+  enter({b,t,at:'topic'},'');
+  box.innerHTML=`<h2>${L(...x.n)}</h2>${x.hero?`<div class="play cloth"><div><p>${L('Нанды бөл, бөлүктөрүн бас. Бөлчөк кантип өзгөрөрүн кара.','Режь нан и нажимай на кусочки. Смотри, как меняется дробь.')}</p><div class="live"><span id="liveF"></span><p id="liveT"></p></div><div class="knife"><button id="less" type="button" aria-label="−1">−</button><button id="more" type="button" aria-label="+1">+</button><span>${L('бөлүктөрдүн саны','сколько частей')}</span></div></div><div id="heroNan"></div></div>`:''}<ul class="list ${x.parts.length===4?'four':'two'}">${x.parts.map((p,i)=>card(`data-p="${i}"`,x.hero?PIC[i]():p.glyph,L(...p.n),tally(b,t,i))).join('')}</ul>`;
+  box.querySelector('.list').onclick=e=>{const k=e.target.closest('[data-p]');if(k)learn(b,t,+k.dataset.p)};
+  if(x.hero){$('less').onclick=()=>slice(-1);$('more').onclick=()=>slice(1);bread()}
+}
+
+/* ---------- урок ---------- */
+const nameOf=(b,t,p)=>L(...(BOOK[b][t].parts[p].n||BOOK[b][t].n));
+function learn(b,t,p){
+  enter({b,t,p,at:'rule'},'sheet');const x=BOOK[b][t].parts[p];
+  box.innerHTML=`<h2>${nameOf(b,t,p)}</h2><div class="demo cloth${x.demo?'':' ex'}">${x.demo?x.demo().map(([n,on,c])=>`<figure>${nan(n,on)}<figcaption>${F(c)}</figcaption></figure>`).join(''):x.say.map(s=>`<div>${F(s)}</div>`).join('')}</div><div class="rule">${F(L(...x.rule))}</div><div class="row"><button class="main" type="button" id="go">${L('Түшүндүм, баштайлы','Понятно, начнём')}</button></div>`;
+  $('go').onclick=()=>run(b,t,p);
+}
+function run(b,t,p){
+  const g=BOOK[b][t].parts[p].g,plan=[0,1,2,...mix([0,1,2])],marks=[],score={},extra={};let k=0;
+  enter({b,t,p,at:'task'},'sheet');
+  const next=()=>{if(k>=plan.length)return finish();scrollTo(0,0);show(plan[k])};
+  function show(j){
+    const q=g[j].f();let missed=false,on=q.tap!=null?fill(q.n,0):null;
+    if(q.o&&!q.keep)q.o=mix(q.o);
+    const long=q.o&&(q.long||q.o.length>3||q.o.some(o=>{const w=o[0].replace(/<[^>]*>|[{}]/g,'');return w.length>(/[а-яёөүң]/i.test(w)?5:7)}));
+    box.innerHTML=`<div class="steps" role="img" aria-label="${k+1}/${plan.length}">${plan.map((_,x)=>`<i class="${x===k?'now':marks[x]===true?'ok':marks[x]===false?'no':''}"></i>`).join('')}</div><p class="q">${F(q.q)}</p>${q.big?`<div class="big${q.small?' small':''}"><div>${F(q.big)}</div></div>`:''}${q.say?`<div class="say">${q.say}</div>`:''}${q.pic||on?`<div class="pic cloth" id="pic">${q.pic||''}</div>`:''}${q.o?`<div class="opts${long?' long':q.o.length===2?' pairs':''}">${q.o.map((o,x)=>`<button type="button" data-x="${x}"><span>${F(o[0])}</span></button>`).join('')}</div>`:`<div class="row"><button class="main" type="button" id="check">${L('Текшерүү','Проверить')}</button></div>`}<div class="fb" id="fb" role="status"></div>`;
+    const fb=(good,text)=>{$('fb').className='fb '+(good?'yes':'no');$('fb').innerHTML=`<span class="mark">${good?L('Туура!','Верно!'):L('Дагы ойлон','Подумай ещё')}</span>${F(text)}`;if(good){$('fb').insertAdjacentHTML('beforeend',(q.after||'')+`<div class="row"><button class="main" type="button" id="nx">${L('Кийинки','Дальше')}</button></div>`);$('nx').onclick=()=>{k++;next()};$('nx').focus({preventScroll:true});$('nx').scrollIntoView({block:'nearest'})}else $('fb').scrollIntoView({block:'nearest'})};
+    const right=()=>{
+      let more=false;const r=score[j]||(score[j]=[0,0]);marks[k]=!missed;r[1]++;
+      if(!missed)r[0]++;else if(!extra[j]){extra[j]=more=true;plan.push(j)}      // ошибся: в конце будет ещё одно похожее
+      fb(true,!missed?'':more?L('Эми чыкты. Аягында ушуга окшош дагы бир мисал болот.','Теперь получилось. В конце будет ещё одно похожее задание.'):L('Эми чыкты.','Теперь получилось.'));
+    };
+    if(on){live($('pic'),q.n,on);$('check').onclick=()=>{const x=on.filter(Boolean).length;if(x===q.tap){$('pic').dataset.off=1;$('check').hidden=true;right()}else{if(x)missed=true;fb(false,x?q.why(x):L('Адегенде табактагы бош орундарды бас.','Сначала нажми на пустые места на тарелке.'))}}}
+    else box.querySelector('.opts').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const o=q.o[b.dataset.x];b.disabled=true;if(o[1]){missed=true;b.classList.add('bad');fb(false,o[1])}else{b.classList.add('right');box.querySelectorAll('.opts button').forEach(x=>x.disabled=true);right()}};
+  }
+  function finish(){
+    enter({b,t,p,at:'end'},'sheet');for(const j in score)S.log[key(b,t,p,j)]=score[j];save();
+    const ok=Object.values(score).reduce((s,x)=>s+x[0],0),weak=Object.keys(score).filter(j=>score[j][0]<score[j][1]).map(j=>L(...g[j].k)),after=p+1<BOOK[b][t].parts.length?[b,t,p+1]:t+1<BOOK[b].length?[b,t+1,0]:null;
+    box.innerHTML=`<h2>${L('Тема бүттү','Тема пройдена')}</h2><p class="q" style="margin-top:14px">${L(`Биринчи жолудан туура: ${ok}/${plan.length}`,`С первого раза верно: ${ok} из ${plan.length}`)}</p><div class="rule">${weak.length?`<p>${L('Дагы машыгуу керек:','Стоит ещё потренировать:')}</p><ul>${weak.map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>${L('Баары биринчи жолудан чыкты.','Всё получилось с первого раза.')}</p>`}${after?`<p>${L('Кийинки тема:','Следующая тема:')} <b>${nameOf(...after)}</b></p>`:''}</div><div class="row">${after?`<button class="main" type="button" id="nt">${L('Кийинки тема','Дальше')}</button>`:''}<button type="button" id="ag">${L('Дагы бир жолу','Ещё раз')}</button></div>`;
+    if(after)$('nt').onclick=()=>learn(...after);$('ag').onclick=()=>run(b,t,p);
+  }
+  next();
+}
+function lang(l){
+  S.lang=l;save();document.documentElement.lang=l;$('ky').setAttribute('aria-pressed',l==='ky');$('ru').setAttribute('aria-pressed',l==='ru');
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=L(...T[e.dataset.t]));document.title=L('Сабакты кайтала, 5, 7, 9-класс','Повтори урок, 5, 7, 9 класс');
+  const v=view;if(!v)home();else if(v.at==='topic')topic(v.b,v.t);else(v.at==='task'?run:learn)(v.b,v.t,v.p);
+}
+$('ky').onclick=()=>lang('ky');$('ru').onclick=()=>lang('ru');
+lang(S.lang);
+}
+</script>
+<script>if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script></body></html>
